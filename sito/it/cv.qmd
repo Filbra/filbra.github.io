@@ -20,7 +20,7 @@ pageclass: cv
 Mi sono formato come archeologo e ho conseguito il dottorato in Scienze ambientali all’Università degli Studi di Milano. Oggi mi occupo di geomorfologia e storia ambientale dei paesaggi agrari.
 :::
 
-[ORCID](https://orcid.org/0000-0001-7970-8578) · [Scopus](https://www.scopus.com/authid/detail.uri?authorId=57201781106) · [UNIMI](https://expertise.unimi.it/resource/person/35209)
+[ORCID](https://orcid.org/0000-0001-7970-8578)↗ · [Scopus](https://www.scopus.com/authid/detail.uri?authorId=57201781106)↗ · [UNIMI](https://expertise.unimi.it/resource/person/35209)↗
 
 ## Esperienze di ricerca
 
