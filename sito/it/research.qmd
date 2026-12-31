@@ -94,13 +94,13 @@ Progetto transetti di ricognizione, cartografo le strutture con QField e documen
 
 ### [MATILDA](https://explorers.nationalgeographic.org/directory/filippo-brandolini) {#matilda}
 
-[Appennino settentrionale · National Geographic Society]{.eyebrow}
+[Appennino settentrionale (Italia) · National Geographic Society]{.eyebrow}
 
 Coordino MATILDA, un progetto sui terrazzamenti agricoli medievali dell’Appennino settentrionale. Confrontiamo modelli del terreno ad alta risoluzione, profili pedologici e dati geochimici per ricostruire la costruzione e la manutenzione dei terrazzi. Le conoscenze delle comunità locali ci aiutano a interpretare le strutture oggi nascoste dal bosco.
 
 ### ERTALAS {#ertalas}
 
-[Anti Atlante occidentale · Università degli Studi di Milano]{.eyebrow}
+[Anti Atlante occidentale (Marocco) · Università degli Studi di Milano]{.eyebrow}
 
 Coordino le ricerche in Marocco insieme ai colleghi dell’Université Ibn Zohr. Nei dintorni di Aït Baha rileviamo campi terrazzati, alberi di argan e granai collettivi, gli *igoudar*. Confrontiamo la loro distribuzione con le pendenze e il reticolo idrografico per capire come le comunità gestissero le risorse idriche e proteggessero i raccolti.
 

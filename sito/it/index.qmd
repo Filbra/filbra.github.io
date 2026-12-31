@@ -10,9 +10,9 @@ pageclass: home
 
 ```{=html}
 <section class="panorama"><figure class="current"><img src="../images/field/IMG_20261111_121454040_HDR.webp" alt="Torre in pietra sulla scarpata rocciosa"><figcaption>Anti Atlante occidentale · Marocco</figcaption></figure><figure class=""><img src="../images/field/IMG_20210325_102419.webp" alt="Terrazzi su un versante boscoso"><figcaption>Vetto d’Enza · Appennino settentrionale</figcaption></figure><figure class=""><img src="../images/field/IMG_20261110_114959002_HDR.webp" alt="Edifici in pietra e rilievi sullo sfondo"><figcaption>Anti Atlante occidentale · Marocco</figcaption></figure><figure class=""><img src="../images/field/IMG_20210325_113122.webp" alt="Alberi e viti vicino ai muri a secco"><figcaption>Vetto d’Enza · Appennino settentrionale</figcaption></figure><div class="lead"><div class="eyebrow">Università di Milano · Scienze della Terra</div><h1>Quali tracce del passato restano nei paesaggi di oggi?</h1></div>
-<div class="pager"><button class="prev" aria-label="Indietro">←</button><output>01 / 04</output><button class="next" aria-label="Avanti">→</button><button class="play" aria-label="Pause">Ⅱ</button><span>Anti Atlante occidentale · Marocco</span></div></section>
+<div class="pager"><button class="prev" aria-label="Indietro">←</button><output>01 / 04</output><button class="next" aria-label="Avanti">→</button><button class="play" aria-label="Pausa">Ⅱ</button><span>Anti Atlante occidentale · Marocco</span></div></section>
 <script defer src="../assets/gallery.js"></script>
-<section class="statement"><h2>Paesaggi nel tempo</h2><div><p>Sono Filippo Brandolini, ricercatore in tenure track in Geografia fisica e Geomorfologia all’Università degli Studi di Milano. Studio come le comunità sceglievano dove abitare e coltivare. Indago gli effetti delle pratiche agricole del passato sul suolo, sulla vegetazione e sullo stoccaggio del carbonio.</p><a href="cv.html">National Geographic Explorer · Due fellowship MSCA ↗</a></div></section>
+<section class="statement"><h2>Paesaggi nel tempo</h2><div><p>Sono Filippo Brandolini, ricercatore in tenure track in Geografia fisica e Geomorfologia all’Università degli Studi di Milano. Studio come le comunità sceglievano dove abitare e coltivare. Indago gli effetti delle pratiche agricole del passato sul suolo, sulla vegetazione e sullo stoccaggio del carbonio.</p><a href="https://explorers.nationalgeographic.org/directory/filippo-brandolini">National Geographic Explorer</a> · <a href="cv.html">Due fellowship MSCA ↗</a></div></section>
 ```
 
 ## Temi di ricerca
@@ -20,7 +20,7 @@ pageclass: home
 ```{=html}
 <div class="tiles">
 <a href="research.html#landscapes"><img src="../images/field/IMG_20261110_114959002_HDR.webp" alt=""><strong>Paesaggi storici</strong><span>Come si sceglieva dove abitare, coltivare e conservare i raccolti?</span></a>
-<a href="research.html#geoarchaeology"><img src="../images/field/IMG_20210325_102900.webp" alt=""><strong>Geoarcheologia</strong><span>Come distinguere gli interventi umani dalle trasformazioni naturali di un versante?</span></a>
+<a href="research.html#geoarchaeology"><img src="../images/field/IMG_20261110_140735393_HDR~2.jpg" alt=""><strong>Geoarcheologia</strong><span>Come distinguere gli interventi umani dalle trasformazioni naturali di un versante?</span></a>
 <a href="research.html#ecosystem-services"><img src="../images/field/IMG_20261114_102048432.webp" alt=""><strong>Servizi ecosistemici</strong><span>Quali pratiche agricole storiche possono limitare l’erosione e favorire lo stoccaggio del carbonio?</span></a>
 <a href="research.html#agroforestry"><img src="../images/field/IMG_20210325_113122.webp" alt=""><strong>Agroforestazione e terrazzi</strong><span>Come si ricostruiscono le pratiche agricole del passato a partire da filari e muri a secco?</span></a>
 </div>

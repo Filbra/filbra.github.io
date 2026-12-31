@@ -23,7 +23,7 @@
 <meta name="author" content="Filippo Brandolini">
 <meta name="robots" content="max-image-preview:large">
 <link rel="stylesheet" href="$if(italiano)$../$endif$assets/style.css">
-<link rel="icon" href="$if(italiano)$../$endif$assets/mark.svg">
+<link rel="icon" href="data:,">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -116,7 +116,7 @@
 </head>
 <body>
 <a class="skip" href="#content">$if(italiano)$Vai al contenuto$else$Skip to content$endif$</a>
-<header><a class="brand" href="index.html"><img width="34" height="34" alt="" src="$if(italiano)$../$endif$assets/mark.svg">Filippo Brandolini</a>
+<header><a class="brand" href="index.html">Filippo Brandolini</a>
 <nav>
 <a href="research.html">$if(italiano)$Ricerca$else$Research$endif$</a>
 <a href="publications.html">$if(italiano)$Pubblicazioni$else$Publications$endif$</a>
@@ -139,4 +139,12 @@ $body$
 <a rel="me" href="https://github.com/Filbra">GitHub ↗</a>
 <a rel="me" href="https://expertise.unimi.it/resource/person/35209">UNIMI ↗</a>
 </div></div></footer>
+<script>
+for (const a of document.querySelectorAll('a[href]')) {
+  if (['http:', 'https:'].includes(a.protocol) && a.origin !== location.origin) {
+    a.target = '_blank';
+    a.relList.add('noopener');
+  }
+}
+</script>
 </body></html>
