@@ -27,8 +27,8 @@ jobs:
           quarto render
           test -s _site/index.html
           test -s _site/it/index.html
-          test -s _site/msca.html
-          test -s _site/it/msca.html
+          test -s _site/collaboration.html
+          test -s _site/it/collaboration.html
       - uses: actions/upload-pages-artifact@v3
         with:
           path: sito/_site
