@@ -91,7 +91,7 @@ I design survey transects, map structures in QField and document soil and sedime
 
 ## Research projects {#projects}
 
-### [MATILDA](https://explorers.nationalgeographic.org/directory/filippo-brandolini) (2026). {#matilda}
+### [MATILDA](https://explorers.nationalgeographic.org/directory/filippo-brandolini) {#matilda}
 
 [Northern Apennines (Italy) · National Geographic Society]{.eyebrow}
 
