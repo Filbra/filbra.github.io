@@ -1,0 +1,49 @@
+---
+title: "Didattica e tesi"
+description: "Corsi di GIS, telerilevamento e geoarcheologia e proposte di tesi."
+lang: it
+italiano: true
+filelink: teaching.html
+slug: "teaching.html"
+pageclass: teaching
+---
+
+[Didattica / Formazione]{.eyebrow}
+
+# Didattica e tesi
+
+::: {.intro}
+Insegno a usare carte storiche, immagini satellitari e osservazioni sul terreno per ricostruire gli ambienti del passato.
+:::
+
+## Corsi e seminari selezionati
+
+### Università di Pavia
+
+*Digital and computational methods in GeoArchaeology* · 2023/24
+
+Insegnamento magistrale di 36 ore, 6 CFU. Nei seminari degli anni precedenti ho trattato QGIS e la fotogrammetria Structure from Motion per l’archeologia.
+
+### Università degli Studi di Milano
+
+*New approaches in geomorphological and geoarchaeological mapping* · 2023
+
+Corso di dottorato in Scienze della Terra sull’analisi spaziale e Google Earth Engine.
+
+### Università di Torino
+
+*Digital geoarchaeological approaches for multi-scale landscape modeling* · 2023/24
+
+Corso di dottorato dedicato alla modellazione dei paesaggi a diverse scale spaziali.
+
+## Proposte di tesi
+
+Ho seguito come correlatore tesi sugli insediamenti preistorici delle Prealpi lombarde, sulle comunità dell’età del Bronzo nella Pianura Padana e sull’archeologia funeraria in Sudan. Per discutere una tesi, scrivimi indicando il corso di laurea, l’area di studio e la domanda di ricerca.
+
+[filippo.brandolini@unimi.it](mailto:filippo.brandolini@unimi.it)
+
+## Altri seminari e lezioni
+
+- 23.11.2020 · Milano · Strumenti GIS e WebGIS per una lettura interattiva del paesaggio.
+- 29.05.2020 · Milano · “Point Pattern Analysis” e l’analisi dei sistemi insediativi romani e medievali in Pianura Padana
+- 21.05.2020 · Pavia · Per rivis et paludibus: genesis, development and management of Early Medieval swamps (Po Plain, N Italy).

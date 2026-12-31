@@ -1,0 +1,34 @@
+---
+title: "MSCA Postdoctoral Fellowships 2027 in Milan"
+description: "Develop a European Postdoctoral Fellowship proposal in geoarchaeology or geomorphology with Filippo Brandolini at the University of Milan."
+lang: en
+filelink: msca.html
+slug: "msca.html"
+pageclass: msca
+---
+
+[University of Milan · Expressions of interest]{.eyebrow}
+
+# MSCA Postdoctoral Fellowships 2027
+
+::: {.intro}
+Interested in joining me in Milan for a European Postdoctoral Fellowship? I welcome proposals on geoarchaeology, geomorphology and historical agricultural landscapes.
+:::
+
+I’m [Filippo Brandolini](cv.html). I held two Marie Skłodowska-Curie fellowships, HiLSS and RhECAST. I can help you design a fieldwork plan, identify training opportunities and explain how our respective skills would strengthen the project. Funding depends on a successful joint application.
+
+## Possible research questions
+
+- How long do terraces retain soil after farmers stop maintaining them?
+- How did water availability influence the location of collective granaries in Morocco?
+- Where could restoring historic agroforestry systems reduce erosion?
+
+I also welcome independent ideas that complement [my research](research.html).
+
+## Get in touch
+
+Send me a short description of your question, the evidence you plan to use and why Milan would be a good host. Include a link to your CV or a relevant paper if available.
+
+[Email Filippo ↗](mailto:filippo.brandolini@unimi.it?subject=MSCA%20PF%202027)
+
+Please check the [European Commission’s eligibility and mobility rules](https://marie-sklodowska-curie-actions.ec.europa.eu/actions/postdoctoral-fellowships) and [UNIMI guidance](https://work.unimi.it/servizi_ricerca/bandi_finanz/134354.htm).

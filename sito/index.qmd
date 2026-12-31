@@ -1,0 +1,82 @@
+---
+title: "Geoarchaeology and geomorphology"
+description: "Filippo Brandolini studies agricultural landscapes, soil erosion and agroforestry at the University of Milan. Projects and MSCA supervision."
+lang: en
+filelink: index.html
+slug: ""
+pageclass: home
+---
+
+::::: {.hero}
+:::: {}
+::: {.eyebrow}
+University of Milan · Earth Sciences
+:::
+
+# Filippo Brandolini
+
+::: {.intro}
+Tenure-track Assistant Professor of Physical Geography and Geomorphology
+:::
+
+::: {.bio}
+I study how farming shapes the land over centuries, from the tree-lined fields of the Po Plain to the terraced hillsides of Morocco’s Anti-Atlas.
+
+[National Geographic Explorer · Two-time MSCA fellow](cv.html)
+:::
+
+<div class="links"><a href="research.html">Explore my research →</a><a href="mailto:filippo.brandolini@unimi.it">Email me ↗</a></div>
+::::
+
+:::: {.art}
+<img src="images/terraces.svg" width="760" height="640" alt="Illustration of terraced farmland and farmhouses on a hillside">
+
+<div class="caption"><span>Fig. 01</span><span>Terraced landscapes</span></div>
+::::
+:::::
+
+::: {.band}
+[MSCA 2027]{.eyebrow}
+
+Interested in a postdoctoral fellowship in Milan?
+
+[Work with me →](msca.html)
+:::
+
+## Research themes
+
+::::: {.columns}
+:::: {}
+[01 / Northern Apennines]{.eyebrow}
+
+### [Medieval terraces](research.html#matilda)
+
+When did farmers first build the steps that still shape the slopes around Vetto d’Enza?
+::::
+:::: {}
+[02 / Western Anti-Atlas]{.eyebrow}
+
+### [Amazigh landscapes](research.html#ertalas)
+
+What can the location of collective granaries tell us about access to farmland and water?
+::::
+:::: {}
+[03 / Po Plain]{.eyebrow}
+
+### [Trees among crops](research.html#rhecast)
+
+How much carbon could we store by reintroducing rows of trees into arable fields?
+::::
+:::::
+
+## Selected papers
+
+[2026 · Antiquity]{.eyebrow}
+
+[Beyond fortified granaries: the Amazigh historical landscapes of the western Anti-Atlas (Morocco) ↗](https://doi.org/10.15184/aqy.2026.10495)
+
+[2025 · Scientific Reports]{.eyebrow}
+
+[Geoarchaeology reveals development of terrace farming in the Northern Apennines during the Medieval Climate Anomaly ↗](https://doi.org/10.1038/s41598-025-08396-2)
+
+[Browse publications →](publications.html)

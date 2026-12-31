@@ -1,0 +1,48 @@
+---
+title: "Teaching and supervision"
+description: "Courses in GIS, remote sensing and geoarchaeology, and opportunities for thesis supervision."
+lang: en
+filelink: teaching.html
+slug: "teaching.html"
+pageclass: teaching
+---
+
+[Teaching / Mentoring]{.eyebrow}
+
+# Teaching and supervision
+
+::: {.intro}
+I teach students to turn maps, satellite images and field observations into evidence about past environments.
+:::
+
+## Selected courses
+
+### University of Pavia
+
+*Digital and computational methods in GeoArchaeology* · 2023/24
+
+A 36-hour master’s course worth 6 ECTS. Earlier seminars covered QGIS and Structure from Motion photogrammetry for archaeologists.
+
+### University of Milan
+
+*New approaches in geomorphological and geoarchaeological mapping* · 2023
+
+A doctoral course on spatial analysis and Google Earth Engine in the Earth Sciences programme.
+
+### University of Turin
+
+*Digital geoarchaeological approaches for multi-scale landscape modeling* · 2023/24
+
+Doctoral training in landscape modelling at different spatial scales.
+
+## Thesis enquiries
+
+I have co-supervised theses on prehistoric settlement in the Lombard Prealps, Bronze Age communities in the Po Plain and funerary archaeology in Sudan. If you have an idea, send me your research question, study area and degree programme.
+
+[filippo.brandolini@unimi.it](mailto:filippo.brandolini@unimi.it)
+
+## Additional seminars and guest lectures
+
+- 23.11.2020 · Milano · Strumenti GIS e WebGIS per una lettura interattiva del paesaggio.
+- 29.05.2020 · Milano · “Point Pattern Analysis” e l’analisi dei sistemi insediativi romani e medievali in Pianura Padana
+- 21.05.2020 · Pavia · Per rivis et paludibus: genesis, development and management of Early Medieval swamps (Po Plain, N Italy).

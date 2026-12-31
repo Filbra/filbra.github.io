@@ -1,0 +1,49 @@
+---
+title: "Ricerca e attività sul campo"
+description: "Terrazzamenti, erosione, agroforestazione e campagne geoarcheologiche in Italia, Marocco e Spagna."
+lang: it
+italiano: true
+filelink: research.html
+slug: "research.html"
+pageclass: research
+---
+
+[Ricerca / Attività sul campo]{.eyebrow}
+
+# Paesaggi agrari nel tempo
+
+::: {.intro}
+Un muro a secco può sopravvivere per secoli all’ultimo raccolto. Studio quali altre tracce restano nei suoli, nei percorsi dell’acqua e nella distribuzione degli alberi.
+:::
+
+## MATILDA {#matilda}
+
+[Appennino settentrionale · National Geographic Society]{.eyebrow}
+
+Coordino MATILDA, un progetto sui terrazzamenti agricoli medievali dell’Appennino settentrionale. Confrontiamo modelli del terreno ad alta risoluzione, profili pedologici e dati geochimici per ricostruire la costruzione e la manutenzione dei terrazzi. Le conoscenze delle comunità locali ci aiutano a interpretare le strutture oggi nascoste dal bosco.
+
+[Leggi lo studio sull’Appennino settentrionale ↗](https://doi.org/10.1038/s41598-025-08396-2)
+
+## ERTALAS {#ertalas}
+
+[Anti Atlante occidentale · Università degli Studi di Milano]{.eyebrow}
+
+Coordino le ricerche in Marocco insieme ai colleghi dell’Université Ibn Zohr. Nei dintorni di Aït Baha rileviamo campi terrazzati, alberi di argan e granai collettivi, gli *igoudar*. Confrontiamo la loro distribuzione con le pendenze e il reticolo idrografico per capire come le comunità gestissero le risorse idriche e proteggessero i raccolti.
+
+[Il contributo su Antiquity ↗](https://doi.org/10.15184/aqy.2026.10495)
+
+## RhECAST {#rhecast}
+
+[2024–2026 · MSCA Global Fellowship · MIT / Milano]{.eyebrow}
+
+Ho usato fonti agrarie storiche e modelli spaziali per stimare quanto carbonio si potrebbe accumulare ripristinando i filari nella Pianura Padano-Veneta. Il punto di partenza è la *coltura promiscua*, che associava seminativi e alberi, spesso utilizzati come sostegni vivi per le viti.
+
+[CORDIS ↗](https://cordis.europa.eu/project/id/101105219) · [Scientific Reports ↗](https://doi.org/10.1038/s41598-025-18950-7)
+
+## HiLSS {#hilss}
+
+[2020–2022 · MSCA Individual Fellowship · Newcastle University]{.eyebrow}
+
+Come è cambiata la perdita di suolo al variare delle pratiche agricole? Ho confrontato cartografie storiche e modelli di erosione nell’Appennino tosco-emiliano e in Galizia, in Spagna.
+
+[CORDIS ↗](https://cordis.europa.eu/project/id/890561) · [GitHub ↗](https://github.com/Filbra/HLC-RUSLE-HiLSS-Project)

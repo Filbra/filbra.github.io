@@ -1,0 +1,19 @@
+project:
+  type: website
+  output-dir: _site
+  render: ["*.qmd", "it/*.qmd"]
+  resources: [assets/, images/, robots.txt]
+website:
+  title: "Filippo Brandolini"
+  site-url: https://filbra.github.io
+  search: false
+  navbar: false
+format:
+  html:
+    theme: none
+    template: layout.html
+    toc: false
+    anchor-sections: false
+    section-divs: false
+    html-math-method: plain
+lang: en

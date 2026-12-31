@@ -1,0 +1,11 @@
+<style xmlns="http://purl.org/net/xbiblio/csl" version="1.0" class="in-text">
+<info><title>Brandolini publications</title><id>https://filbra.github.io/academic</id><updated>2026-12-31T00:00:00Z</updated></info>
+<citation><layout><text variable="title"/></layout></citation>
+<bibliography et-al-min="8" et-al-use-first="6"><sort><key variable="issued" sort="descending"/><key variable="title"/></sort>
+<layout><date variable="issued" suffix=" · "><date-part name="year"/></date>
+<text variable="title" font-weight="bold" suffix=" "/>
+<names variable="author" suffix=". "><name name-as-sort-order="all" initialize-with=". " delimiter=", "/></names>
+<text variable="container-title" font-style="italic"/><text variable="publisher" font-style="italic"/>
+<text variable="volume" prefix=", "/><text variable="issue" prefix="(" suffix=")"/><text variable="page" prefix=", "/><text variable="note" prefix=", "/>
+<text variable="DOI" prefix=" · DOI "/></layout></bibliography>
+</style>

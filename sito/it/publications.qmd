@@ -1,0 +1,32 @@
+---
+title: "Pubblicazioni"
+description: "Articoli e libri di Filippo Brandolini, con ricerca per autore, titolo e anno."
+lang: it
+italiano: true
+filelink: publications.html
+slug: "publications.html"
+pageclass: publications
+bibliography: ../publications.bib
+csl: ../assets/academic.csl
+nocite: |
+  @*
+---
+
+[Produzione scientifica]{.eyebrow}
+
+# Pubblicazioni
+
+[UNIMI ↗](https://expertise.unimi.it/resource/person/35209) · [ORCID ↗](https://orcid.org/0000-0001-7970-8578)
+
+[Dati e software](#software) · [Convegni](conferences.html)
+
+<div id="tools"></div>
+
+::: {#refs}
+:::
+
+<script defer src="../assets/filter.js"></script>
+
+## Dati e software {#software}
+
+{{< include ../_software.qmd >}}

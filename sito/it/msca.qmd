@@ -1,0 +1,35 @@
+---
+title: "MSCA Postdoctoral Fellowships 2027 a Milano"
+description: "Proponi una European Postdoctoral Fellowship in geoarcheologia o geomorfologia con Filippo Brandolini alla Statale di Milano."
+lang: it
+italiano: true
+filelink: msca.html
+slug: "msca.html"
+pageclass: msca
+---
+
+[Università degli Studi di Milano · Manifestazioni di interesse]{.eyebrow}
+
+# MSCA Postdoctoral Fellowships 2027
+
+::: {.intro}
+Vuoi sviluppare con me una European Postdoctoral Fellowship a Milano? Accolgo proposte di geoarcheologia, geomorfologia e studio dei paesaggi agrari storici.
+:::
+
+Sono [Filippo Brandolini](cv.html) e ho vinto due borse Marie Skłodowska-Curie, HiLSS e RhECAST. Posso aiutarti a pianificare il lavoro sul terreno, individuare opportunità formative e chiarire il contributo delle nostre rispettive competenze. Il finanziamento dipende dall’esito della candidatura congiunta.
+
+## Possibili domande di ricerca
+
+- Per quanto tempo i terrazzamenti trattengono il suolo dopo l’abbandono?
+- In che modo la disponibilità d’acqua ha influenzato la distribuzione dei granai collettivi in Marocco?
+- In quali aree il ripristino dei sistemi agroforestali storici potrebbe ridurre l’erosione?
+
+Mi interessano anche idee autonome che integrino [le mie ricerche](research.html).
+
+## Come contattarmi
+
+Scrivimi indicando la domanda di ricerca, i dati che intendi utilizzare e perché hai scelto Milano. Se disponibile, aggiungi un link al CV o a una tua pubblicazione pertinente.
+
+[Scrivimi ↗](mailto:filippo.brandolini@unimi.it?subject=MSCA%20PF%202027)
+
+Verifica i [requisiti di ammissibilità e mobilità della Commissione europea](https://marie-sklodowska-curie-actions.ec.europa.eu/actions/postdoctoral-fellowships) e le [indicazioni di Ateneo](https://work.unimi.it/servizi_ricerca/bandi_finanz/134354.htm).

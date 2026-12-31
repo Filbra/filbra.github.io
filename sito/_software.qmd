@@ -1,0 +1,7 @@
+- [Using the Widom-Rowlinson penetrable sphere model to understand past human occupation (v. 1.0) ↗](https://doi.org/10.5281/zenodo.8042980)
+
+- [Spatial Humanities: the application of Neyman-Scott Cluster Process in landscape archaeology (v. 1.0.2) ↗](https://doi.org/10.5281/zenodo.4384806)
+
+- [Spatial statistics to reveal patterns and connections in the historic landscape (v. 1.0) ↗](https://doi.org/10.5281/zenodo.5907228)
+
+- [A Colab-Python script code to identify palaeo-landscape features (v. 1.1.1) ↗](https://doi.org/10.5281/zenodo.4384104)

@@ -1,0 +1,320 @@
+---
+title: "Convegni e seminari"
+description: "Relazioni, poster, seminari su invito e sessioni coordinate da Filippo Brandolini."
+lang: it
+italiano: true
+filelink: conferences.html
+slug: "conferences.html"
+pageclass: conferences
+---
+
+[Attività scientifica]{.eyebrow}
+
+# Convegni e seminari
+
+<div id="tools"></div>
+
+::: {.event}
+[2026 · 03–04.12 · Milano]{.eyebrow}
+
+### III Forum Nazionale di Agroforestazione (AIAF)
+
+- Sessione: Paesaggio e territorio
+- Comunicazione orale: La coltura promiscua: evoluzione, declino e prospettive future per una agricoltura carbon-smart in Italia settentrionale
+:::
+
+::: {.event}
+[2026 · 30.08–05.09 · Hiroshima]{.eyebrow}
+
+### FOSS4G Global 2026
+
+- Comunicazione orale: An Open-Source GeoAI Workflow for Mapping Historic Agricultural Terraces
+:::
+
+::: {.event}
+[2026 · 02–06.02 · Christchurch]{.eyebrow}
+
+### 11th IAG International Conference on Geomorphology (ICG)
+
+- Sessione: Human impact on geomorphological processes: from the Quaternary record to the present, looking to future trends
+- Intervento: Assessing the Geomorphic Consequences of Historic Agroforestry Abandonment in Northern Italy
+:::
+
+::: {.event}
+[2026 · Aït Melloul · Su invito]{.eyebrow}
+
+### Ibn Zohr University, Faculty of Languages, Arts and Human Sciences
+
+- Historic Landscape Characterisation: A GIS Retrogressive Landscape Analysis
+:::
+
+::: {.event}
+[2025 · 15–19.12 · New Orleans]{.eyebrow}
+
+### American Geophysical Union (AGU) Annual Meeting
+
+- Sessione: GC31G: Data-Driven Approaches to Improve Climate Impact Accounting for Nature-Based Carbon Removal
+- Poster: A data-driven framework to quantify nature-based carbon removal from historic silvoarable landscapes
+:::
+
+::: {.event}
+[2025 · 09–13.09 · Udine / Cividale del Friuli · Contributo negli atti]{.eyebrow}
+
+### X Congresso Nazionale di Archeologia Medievale
+
+- L’origine medievale dell’agricoltura terrazzata in Appennino Reggiano (IX-XIII secolo): evidenze geocronologiche dal caso studio di Vetto d’Enza (RE)
+:::
+
+::: {.event}
+[2025 · 23–27.04 · Denver]{.eyebrow}
+
+### Society for American Archaeology (SAA), 90th Annual Meeting
+
+- Coordinamento della sessione: Interdisciplinary Approaches to Landscape Archaeology
+- Intervento: GIS Modeling: Cross-Disciplinary Approaches Between Landscape Archaeology and Ecosystem Services Science
+:::
+
+::: {.event}
+[2024 · 09–13.12 · Washington, DC]{.eyebrow}
+
+### American Geophysical Union (AGU) Annual Meeting
+
+- Sessione: GC109 Multisector Dynamics: Advances in Global-to-Regional Land Use and Land Cover Change Modeling
+- Intervento: Assessing the Impact of Abandoning Historical Agroforestry Practices on Carbon Dioxide removal: implication for restoration policies
+:::
+
+::: {.event}
+[2024 · 28–31.08 · Roma]{.eyebrow}
+
+### 30th European Association of Archaeologists (EAA) Annual Meeting
+
+- Sessione: #1101 – Imprints – Tracing Late Prehistoric Environmental Impact in Southern Europe through Non/Low Invasive Methods (Co-organizzazione)
+- Sessione: #472 · Archaeologies of Climate Change: Current Issues and Future Directions
+- Comunicazione orale: Insights on Terrace Farming and Human Adaptations to Late Holocene Climate Change in Northern Apennines (Italy)
+:::
+
+::: {.event}
+[2023 · 30.08–02.09 · Belfast]{.eyebrow}
+
+### 29th European Association of Archaeologists (EAA) Annual Meeting
+
+- Sessione: #176 – Terraces as Sustainable Historic Landscapes Theme: Net Zero Archaeologies – Sustainability in the Past, Present and Future
+- Comunicazione orale: Origin, development and land degradation of the Northern Apennines rural landscape (Italy)
+:::
+
+::: {.event}
+[2023 · 14–20.07 · Roma]{.eyebrow}
+
+### XXI International Union for Quaternary Research (INQUA) Congress · Time for Change
+
+- Sessione 197: How can archaeology, palaeoecology, traditional knowledge, and more than-human approaches contribute towards a more sustainable and culturally informed future?
+- Poster: Preserving archaeological landscape to lower soil erosion risk in mountainous areas: a modelling approach
+:::
+
+::: {.event}
+[2023 · 23–28.04 · Vienna]{.eyebrow}
+
+### European Geosciences Union (EGU) General Assembly
+
+- Comunicazione orale: Intensification of terrace agriculture on the Northern Apennines during the Medieval Climate Anomaly
+:::
+
+::: {.event}
+[2023 · Genova · Su invito]{.eyebrow}
+
+### ANTIGONE ERC Project Workshop, University of Genoa
+
+- Historic Landscape and Soil Sustainability
+:::
+
+::: {.event}
+[2022 · 11–15.09 · Innsbruck]{.eyebrow}
+
+### International Mountain Conference (IMC)
+
+- Sessione ID20: Geospatial technologies in mountain archaeology
+- Comunicazione orale: Modelling the long-term impact of archaeological landscapes on soil loss and degradation
+:::
+
+::: {.event}
+[2022 · 10–15.09 · Iași · Online]{.eyebrow}
+
+### 7th Landscape Archaeology Conference (LAC)
+
+- Coordinamento della sessione 003: The long-term perspective on sustainable landscapes
+:::
+
+::: {.event}
+[2022 · 31.08–03.09 · Budapest]{.eyebrow}
+
+### 28th European Association of Archaeologists (EAA) Annual Meeting
+
+- Sessione: From the Present to the Past and Back: Crossing Disciplinary and Time Boundaries in Agricultural Research
+- Comunicazione orale: Historic rural landscape and soil sustainability: a modelling approach
+:::
+
+::: {.event}
+[2022 · 26.05 · Santiago de Compostela · Su invito]{.eyebrow}
+
+### New Perspectives for the Study of Historic Landscapes · CISPAC, Universidade de Santiago de Compostela
+
+- Computational methods to investigate the character and evolution of historical landscapes
+:::
+
+::: {.event}
+[2022 · 23–27.05 · Vienna]{.eyebrow}
+
+### European Geosciences Union (EGU) General Assembly
+
+- Comunicazione orale: A landscape archaeological approach to estimate the cover-management and conservation practice factors for RUSLE models
+:::
+
+::: {.event}
+[2021 · 23–24.11 · Online]{.eyebrow}
+
+### 15th International Conference ArcheoFOSS · Open Software, Hardware, Processes, Data and Formats in Archaeological Research
+
+- Comunicazione orale: Palaeo-landscape feature identification: a FOSS cloud-based Python approach through Google Earth Engine (GEE)
+:::
+
+::: {.event}
+[2021 · 13–17.06 · Online]{.eyebrow}
+
+### Computer Applications & Quantitative Methods in Archaeology (CAA) · Digital Crossroads
+
+- Comunicazione orale: The application of Neyman-Scott Cluster Process in landscape archaeology
+:::
+
+::: {.event}
+[2021 · 01–04.06 · Online]{.eyebrow}
+
+### 6th Landscape Archaeology Conference (LAC)
+
+- Coordinamento della sessione 007: The Living Riverscape: Human Adaptive Strategies and Land-Use in Fluvial and Alluvial Environments
+:::
+
+::: {.event}
+[2021 · 19.05 · Heidelberg · Online]{.eyebrow}
+
+### 2nd Workshop on Digital Geoarchaeology, Heidelberg University
+
+- Comunicazione orale: Geological opportunism VS cultural superstructure: understanding past landscape dynamics through point pattern modelling
+:::
+
+::: {.event}
+[2021 · 16–18.05 · Faro · Online]{.eyebrow}
+
+### 9th Developing International Geoarchaeology Conference (DIG), University of Algarve
+
+- Comunicazione orale: Landscape spatial occupation patterns and resource availability in Nuragic Sardinia (Italy): a glimpse of Bronze Age land use strategies
+:::
+
+::: {.event}
+[2021 · 04–06.05 · Lisboa · Online]{.eyebrow}
+
+### European Humanities Conference (EHC) · Portugal and UNESCO
+
+- Poster: Mapping ancient landscapes to inform future sustainable strategies
+- Poster: Wind of change: assessing the impact of wind turbines toward the conservation of landscape heritage (Molise, Italy)
+:::
+
+::: {.event}
+[2021 · 18–29.04 · Vienna · Online]{.eyebrow}
+
+### European Geosciences Union (EGU) General Assembly
+
+- Sessione GM12.7: Enhancing the detection of buried anthropogenic features through a cloud-computing Python procedure
+- Sessione GM12.7: Bedrock, foothills and kinship: reconstructing the funerary landscape of Eastern Sudan
+- Sessione GM2.11: Below the Mosul Dam Lake. Geomorphological reconstruction of historical fluvial pattern of the Tigris River
+:::
+
+::: {.event}
+[2020 · 14–16.10 · Online]{.eyebrow}
+
+### ArcheoFOSS · Open Software, Hardware, Processes, Data and Formats in Archaeological Research
+
+- Comunicazione orale: Human Response to Late Holocene climate change in Northern Italy: integration of Geomorphological and Archaeological data through a FOSS-based workflow
+:::
+
+::: {.event}
+[2020 · 03–07.05 · Vienna · Online]{.eyebrow}
+
+### European Geosciences Union (EGU) General Assembly
+
+- Sessione ITS2.2/GM12.5: Investigate human responses to Late-Holocene changes of fluvial landforms through Spatial Point Pattern Analysis (Po Plain, N Italy)
+:::
+
+::: {.event}
+[2020 · 17–21.02 · Torino]{.eyebrow}
+
+### FOSS4G-IT · Free and Open Source Geographic Data and Software
+
+- Un approccio multidisciplinare per la ricostruzione e valorizzazione dei paesaggi del passato: il ruolo dei software open-access GIS
+:::
+
+::: {.event}
+[2019 · 25–27.06 · Milano]{.eyebrow}
+
+### VIII Italian Young Geomorphologists’ Days (IYGD), Università degli Studi di Milano
+
+- Poster: Historical Cartography As A Geomorphological Dataset To Assess The Human-induced Modification On Fluvial Landscapes
+:::
+
+::: {.event}
+[2019 · 06–11.04 · Vienna]{.eyebrow}
+
+### European Geosciences Union (EGU) General Assembly
+
+- Sessione GM6.3/CL1.16/NH9.27: Geoarchaeological Interpretation Of Historical Cartography To Understand The Human-induced Modification On Fluvial Landscapes
+- Sessione GM6.3/CL1.16/NH9.27: Castles And The Elevated Landscape: Using The Geomorphological Tool To Unveil Unexpected Interactions Between Cultural And Natural Environment In Medieval Communities
+:::
+
+::: {.event}
+[2018 · 16–19.09 · Newcastle upon Tyne / Durham]{.eyebrow}
+
+### 5th Landscape Archaeology Conference (LAC)
+
+- Sessione 38A: Medieval genesis and development of wetlands in Central Po Plain (N Italy)
+:::
+
+::: {.event}
+[2018 · 12–15.09 · Matera · Contributo negli atti]{.eyebrow}
+
+### VIII Congresso Nazionale di Archeologia Medievale
+
+- Valli-Paludi nel Medioevo: il rapporto tra uomo e acque nella Bassa Pianura Reggiana. Le bonifiche laiche per colmata
+:::
+
+::: {.event}
+[2018 · 21.06 · Bologna]{.eyebrow}
+
+### Forme dell’abitare e forme del territorio: un approccio multidisciplinare alla lettura del paesaggio
+
+- Poster: Geomorfologia Urbana E Insediamento Storico: Creazione Di Un Itinerario Geoturistico Nella Città Di Pavia (Lombardia)
+:::
+
+::: {.event}
+[2018 · 25–26.04 · Sasso di Castalda, Potenza]{.eyebrow}
+
+### SIGEA · Il Patrimonio Geologico: dallo studio di base al geoturismo sostenibile
+
+- Poster: From Archaeogeomorphology To Urban Geoheritage Through The Po Plain
+:::
+
+::: {.event}
+[2018 · 25–27.02 · Modena]{.eyebrow}
+
+### 14th Conference of Environmental Archaeology (CEA) · Humans and environmental sustainability: Lessons from the past ecosystems of Europe and Northern Africa
+
+- Medieval environmental changes and flood management in the Central Po Plain
+:::
+
+::: {.event}
+[2017 · 03–06.11 · Newcastle upon Tyne]{.eyebrow}
+
+### 7th Developing International Geoarchaeology (DIG)
+
+- Poster: Micromorphology of domestic space in an Early Medieval village: Anthropogenic Dark Earth from S. Stefano di Poviglio (Northern Italy)
+:::
+
+<script defer src="../assets/filter.js"></script>
