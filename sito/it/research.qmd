@@ -92,17 +92,11 @@ Progetto transetti di ricognizione, cartografo le strutture con QField e documen
 
 ## Progetti di ricerca {#projects}
 
-### MATILDA {#matilda}
+### [MATILDA](https://explorers.nationalgeographic.org/directory/filippo-brandolini) (2026). {#matilda}
 
 [Appennino settentrionale · National Geographic Society]{.eyebrow}
 
 Coordino MATILDA, un progetto sui terrazzamenti agricoli medievali dell’Appennino settentrionale. Confrontiamo modelli del terreno ad alta risoluzione, profili pedologici e dati geochimici per ricostruire la costruzione e la manutenzione dei terrazzi. Le conoscenze delle comunità locali ci aiutano a interpretare le strutture oggi nascoste dal bosco.
-
-
-
-```{=html}
-<figure class="study"><img loading="lazy" src="../images/field/IMG_20210325_102900.webp" alt="Una breccia nel muro a secco di un terrazzo a Vetto d’Enza."><figcaption>Una breccia nel muro a secco di un terrazzo a Vetto d’Enza.</figcaption></figure>
-```
 
 ### ERTALAS {#ertalas}
 
@@ -110,13 +104,7 @@ Coordino MATILDA, un progetto sui terrazzamenti agricoli medievali dell’Appenn
 
 Coordino le ricerche in Marocco insieme ai colleghi dell’Université Ibn Zohr. Nei dintorni di Aït Baha rileviamo campi terrazzati, alberi di argan e granai collettivi, gli *igoudar*. Confrontiamo la loro distribuzione con le pendenze e il reticolo idrografico per capire come le comunità gestissero le risorse idriche e proteggessero i raccolti.
 
-
-
-```{=html}
-<figure class="study"><img loading="lazy" src="../images/field/IMG_20261114_102048432.webp" alt="Campi terrazzati e palme nell’Anti Atlante occidentale, Marocco."><figcaption>Campi terrazzati e palme nell’Anti Atlante occidentale, Marocco.</figcaption></figure>
-```
-
-### RhECAST {#rhecast}
+### [RhECAST](https://cordis.europa.eu/project/id/101105219) {#rhecast}
 
 [2024–2026 · MSCA Global Fellowship · MIT / Milano]{.eyebrow}
 
@@ -124,7 +112,7 @@ Ho usato fonti agrarie storiche e modelli spaziali per stimare quanto carbonio s
 
 [CORDIS ↗](https://cordis.europa.eu/project/id/101105219)
 
-### HiLSS {#hilss}
+### [HiLSS](https://cordis.europa.eu/project/id/890561) {#hilss}
 
 [2020–2022 · MSCA Individual Fellowship · Newcastle University]{.eyebrow}
 
