@@ -1,34 +1,40 @@
 ---
-title: "MSCA Postdoctoral Fellowships 2027 in Milan"
-description: "Develop a European Postdoctoral Fellowship proposal in geoarchaeology or geomorphology with Filippo Brandolini at the University of Milan."
+title: "MSCA supervision and international research collaborations"
+description: "Find a supervisor for an MSCA or another postdoctoral fellowship, or discuss an international research project with Filippo Brandolini at the University of Milan."
 lang: en
 filelink: msca.html
 slug: "msca.html"
 pageclass: msca
 ---
 
-[University of Milan · Expressions of interest]{.eyebrow}
+[University of Milan · Earth Sciences]{.eyebrow}
 
-# MSCA Postdoctoral Fellowships 2027
+# Work with me
 
 ::: {.intro}
-Interested in joining me in Milan for a European Postdoctoral Fellowship? I welcome proposals on geoarchaeology, geomorphology and historical agricultural landscapes.
+How do past farming practices shape soils and landscapes today? I welcome proposals from postdoctoral researchers and international teams exploring this question.
 :::
 
-I’m [Filippo Brandolini](cv.html). I held two Marie Skłodowska-Curie fellowships, HiLSS and RhECAST. I can help you design a fieldwork plan, identify training opportunities and explain how our respective skills would strengthen the project. Funding depends on a successful joint application.
+[Postdoctoral fellowships](#fellowships) · [International projects](#projects)
 
-## Possible research questions
+## MSCA and other postdoctoral fellowships {#fellowships}
 
-- How long do terraces retain soil after farmers stop maintaining them?
-- How did water availability influence the location of collective granaries in Morocco?
-- Where could restoring historic agroforestry systems reduce erosion?
+If you are looking for a supervisor at the University of Milan, I’d be happy to discuss a Marie Skłodowska-Curie Postdoctoral Fellowship (MSCA PF) or another fellowship that fits your project.
 
-I also welcome independent ideas that complement [my research](research.html).
+I held two MSCA fellowships, [HiLSS](research.html#hilss) and [RhECAST](research.html#rhecast). We can work together on the research question, fieldwork and training plan. For example, how long do abandoned terraces retain soil? Could restoring tree rows reduce erosion in arable fields?
 
-## Get in touch
+Send me a short outline of your idea, the fellowship and deadline you have in mind, and a link to your CV or a relevant paper. We can then check whether the scheme and host arrangements fit. Funding depends on a successful application.
 
-Send me a short description of your question, the evidence you plan to use and why Milan would be a good host. Include a link to your CV or a relevant paper if available.
+[Discuss a fellowship ↗](mailto:filippo.brandolini@unimi.it?subject=Postdoctoral%20fellowship)
 
-[Email Filippo ↗](mailto:filippo.brandolini@unimi.it?subject=MSCA%20PF%202027)
+[MSCA eligibility and mobility rules ↗](https://marie-sklodowska-curie-actions.ec.europa.eu/actions/postdoctoral-fellowships) · [University guidance ↗](https://work.unimi.it/servizi_ricerca/bandi_finanz/134354.htm)
 
-Please check the [European Commission’s eligibility and mobility rules](https://marie-sklodowska-curie-actions.ec.europa.eu/actions/postdoctoral-fellowships) and [UNIMI guidance](https://work.unimi.it/servizi_ricerca/bandi_finanz/134354.htm).
+## International research projects {#projects}
+
+I welcome joint proposals, comparative studies and fieldwork with research teams in other countries. I can contribute geoarchaeological field surveys, historical map analysis, GIS and spatial modelling of soil erosion and carbon storage.
+
+One way to collaborate would be to compare how terraces influence runoff across different climates. My work in the [northern Apennines](research.html#matilda) and [Morocco’s Anti-Atlas](research.html#ertalas) offers two starting points. I’m also interested in comparing historical agroforestry systems across regions.
+
+Tell me what you want to investigate, where you work and what you would like me to contribute. If you have a funding call in mind, please include the link and deadline. Early ideas are welcome.
+
+[Discuss a research project ↗](mailto:filippo.brandolini@unimi.it?subject=International%20research%20collaboration)
