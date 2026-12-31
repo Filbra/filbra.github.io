@@ -41,7 +41,7 @@ pageclass: home
 ::: {.band}
 [Work with me]{.eyebrow}
 
-Looking for a fellowship supervisor or a research partner in Milan?
+**Looking for a fellowship supervisor or a research partner ?**
 
 [Explore collaborations →](collaboration.html)
 :::
