@@ -19,7 +19,7 @@ pageclass: home
 ```{=html}
 <div class="tiles">
 <a href="research.html#landscapes"><img src="images/field/IMG_20261110_114959002_HDR.webp" alt=""><strong>Historical landscapes</strong><span>How did people choose where to settle, grow food and store their harvests?</span></a>
-<a href="research.html#geoarchaeology"><img src="images/field/IMG_20210325_102900.webp" alt=""><strong>Geoarchaeology</strong><span>How can we distinguish human earthworks from natural changes in a slope?</span></a>
+<a href="research.html#geoarchaeology"><img src="images/field/IMG_20261110_140735393_HDR~2.jpg" alt=""><strong>Geoarchaeology</strong><span>How can we distinguish human earthworks from natural changes in a slope?</span></a>
 <a href="research.html#ecosystem-services"><img src="images/field/IMG_20261114_102048432.webp" alt=""><strong>Ecosystem services</strong><span>How do historical land uses affect soil retention and carbon storage today?</span></a>
 <a href="research.html#agroforestry"><img src="images/field/IMG_20210325_113122.webp" alt=""><strong>Agroforestry &amp; terraces</strong><span>What can old tree rows and terrace walls tell us about past farming systems?</span></a>
 </div>
