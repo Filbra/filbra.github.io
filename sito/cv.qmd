@@ -19,7 +19,7 @@ pageclass: cv
 I trained as an archaeologist and earned my PhD in Environmental Sciences at the University of Milan. Today I study geomorphology and the environmental history of agricultural landscapes.
 :::
 
-[ORCID ↗](https://orcid.org/0000-0001-7970-8578) · [Scopus ↗](https://www.scopus.com/authid/detail.uri?authorId=57201781106) · [UNIMI ↗](https://expertise.unimi.it/resource/person/35209)
+[ORCID](https://orcid.org/0000-0001-7970-8578) · [Scopus](https://www.scopus.com/authid/detail.uri?authorId=57201781106) · [UNIMI](https://expertise.unimi.it/resource/person/35209)
 
 ## Appointments
 
@@ -29,11 +29,11 @@ Tenure-track Assistant Professor of Physical Geography and Geomorphology, Depart
 
 **2024–2026 · MIT / University of Milan**
 
-Marie Skłodowska-Curie Global Fellow, first at MIT in Cambridge, Massachusetts (2024–2025), then in Milan (2026). Research Affiliate at the MIT Center for Sustainability Science and Strategy in 2026.
+[Marie Skłodowska-Curie Global Fellow](https://cordis.europa.eu/project/id/101105219), first at MIT in Cambridge, Massachusetts (2024–2025), then in Milan (2026). Research Affiliate at the [MIT Center for Sustainability Science and Strategy](https://cs3.mit.edu/) in 2026.
 
 **2020–2023 · Newcastle University**
 
-Marie Skłodowska-Curie Individual Fellow (2020–2022) and Research Associate (2023) at the Centre for Landscape.
+[Marie Skłodowska-Curie Individual Fellow](https://cordis.europa.eu/project/id/890561) (2020–2022) and Research Associate (2023) at the Centre for Landscape.
 
 ## Education
 
@@ -41,7 +41,7 @@ University of Milan · PhD in Environmental Sciences (2020), postgraduate specia
 
 ## Qualifications and service
 
-- National Geographic Explorer (2026).
+- [National Geographic Explorer](https://explorers.nationalgeographic.org/directory/filippo-brandolini) (2026).
 - Associate Editor, *Journal of Maps*, since 2025.
 - Italian National Scientific Qualification for Associate Professor in Archaeology (2024) and Physical Geography and Geomorphology (2023).
 
