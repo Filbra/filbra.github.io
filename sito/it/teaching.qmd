@@ -42,8 +42,11 @@ Ho seguito come correlatore tesi sugli insediamenti preistorici delle Prealpi lo
 
 [filippo.brandolini@unimi.it](mailto:filippo.brandolini@unimi.it)
 
-## Altri seminari e lezioni
+## Altri seminari e lezioni su invito
 
-- 23.11.2020 · Milano · Strumenti GIS e WebGIS per una lettura interattiva del paesaggio.
-- 29.05.2020 · Milano · “Point Pattern Analysis” e l’analisi dei sistemi insediativi romani e medievali in Pianura Padana
-- 21.05.2020 · Pavia · Per rivis et paludibus: genesis, development and management of Early Medieval swamps (Po Plain, N Italy).
+- 02.03.2026 · Agadir · *Historic Landscape Characterisation: A GIS Retrogressive Landscape Analysis*, Facoltà di Lingue, Arti e Scienze Umane, Université Ibn Zohr, Aït Melloul, Marocco.
+- 2023 · Genova · *Historic Landscape and Soil Sustainability*, Workshop del progetto ERC ANTIGONE, Università degli Studi di Genova, Italia.
+- 25.05.2022 · Santiago de Compostela · *Computational Methods to Investigate the Character and Evolution of Historic Landscapes*, CISPAC, Universidade de Santiago de Compostela, Spagna.
+- 23.11.2020 · Milano · *Strumenti GIS e WebGIS per una lettura interattiva del paesaggio*, Università degli Studi di Milano.
+- 29.05.2020 · Milano · *“Point Pattern Analysis” e l’analisi dei sistemi insediativi romani e medievali in Pianura Padana*, Università degli Studi di Milano.
+- 21.05.2020 · Pavia · *Per rivis et paludibus: genesis, development and management of Early Medieval swamps (Po Plain, N Italy)*, Università degli Studi di Pavia.
