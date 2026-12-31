@@ -19,7 +19,7 @@ pageclass: cv
 I trained as an archaeologist and earned my PhD in Environmental Sciences at the University of Milan. Today I study geomorphology and the environmental history of agricultural landscapes.
 :::
 
-[ORCID](https://orcid.org/0000-0001-7970-8578) · [Scopus](https://www.scopus.com/authid/detail.uri?authorId=57201781106) · [UNIMI](https://expertise.unimi.it/resource/person/35209)
+[ORCID](https://orcid.org/0000-0001-7970-8578)↗ · [Scopus](https://www.scopus.com/authid/detail.uri?authorId=57201781106)↗ · [UNIMI](https://expertise.unimi.it/resource/person/35209)↗
 
 ## Appointments
 
