@@ -97,13 +97,11 @@ I design survey transects, map structures in QField and document soil and sedime
 
 I lead MATILDA, a study of medieval agricultural terraces in the northern Apennines. We compare high-resolution terrain models with soil profiles and geochemical evidence to reconstruct how farmers built and maintained terraces. Local knowledge helps us interpret features that are hard to recognise under woodland.
 
-
 ### ERTALAS {#ertalas}
 
 [Western Anti-Atlas (Morocco) · University of Milan]{.eyebrow}
 
 I lead fieldwork in Morocco with colleagues from Université Ibn Zohr. Around Aït Baha, we map terraced fields, argan trees and collective granaries known as *igoudar*. Comparing these features with slope and drainage patterns helps us examine how communities managed scarce water and protected their harvests.
-
 
 ### [RhECAST](https://cordis.europa.eu/project/id/101105219) {#rhecast}
 
@@ -111,14 +109,10 @@ I lead fieldwork in Morocco with colleagues from Université Ibn Zohr. Around A�
 
 I used historic land records and spatial models to test how restoring tree rows in the Po-Venetian Plain could change carbon storage. The starting point was *coltura promiscua*, a farming system in which arable crops shared fields with trees, often supporting grapevines.
 
-[CORDIS ↗](https://cordis.europa.eu/project/id/101105219)
-
 ### [HiLSS](https://cordis.europa.eu/project/id/890561) {#hilss}
 
 [2020–2022 · MSCA Individual Fellowship · Newcastle University]{.eyebrow}
 
 How did changes in land use affect soil loss? I compared historical landscape maps with erosion models in the Tuscan-Emilian Apennines and Galicia, Spain.
-
-[CORDIS ↗](https://cordis.europa.eu/project/id/890561) · [GitHub ↗](https://github.com/Filbra/HLC-RUSLE-HiLSS-Project)
 
 
