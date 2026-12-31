@@ -7,8 +7,11 @@ slug: ""
 pageclass: home
 ---
 
-::::: {.hero}
-:::: {}
+:::::: {.hero}
+::::: {.identity}
+<div class="portrait"><img src="images/filippo-brandolini.webp" width="160" height="160" alt="Filippo Brandolini"></div>
+
+:::: {.details}
 ::: {.eyebrow}
 University of Milan · Earth Sciences
 :::
@@ -19,6 +22,9 @@ University of Milan · Earth Sciences
 Tenure-track Assistant Professor of Physical Geography and Geomorphology
 :::
 
+::::
+:::::
+
 ::: {.bio}
 I study how farming shapes the land over centuries, from the tree-lined fields of the Po Plain to the terraced hillsides of Morocco’s Anti-Atlas.
 
@@ -26,14 +32,7 @@ I study how farming shapes the land over centuries, from the tree-lined fields o
 :::
 
 <div class="links"><a href="research.html">Explore my research →</a><a href="mailto:filippo.brandolini@unimi.it">Email me ↗</a></div>
-::::
-
-:::: {.art}
-<img src="images/terraces.svg" width="760" height="640" alt="Illustration of terraced farmland and farmhouses on a hillside">
-
-<div class="caption"><span>Fig. 01</span><span>Terraced landscapes</span></div>
-::::
-:::::
+::::::
 
 ::: {.band}
 [MSCA 2027]{.eyebrow}

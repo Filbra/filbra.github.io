@@ -8,8 +8,11 @@ slug: ""
 pageclass: home
 ---
 
-::::: {.hero}
-:::: {}
+:::::: {.hero}
+::::: {.identity}
+<div class="portrait"><img src="../images/filippo-brandolini.webp" width="160" height="160" alt="Filippo Brandolini"></div>
+
+:::: {.details}
 ::: {.eyebrow}
 Università di Milano · Scienze della Terra
 :::
@@ -20,6 +23,9 @@ Università di Milano · Scienze della Terra
 Ricercatore in tenure track in Geografia fisica e Geomorfologia
 :::
 
+::::
+:::::
+
 ::: {.bio}
 Studio come l’agricoltura modifica il paesaggio nel corso dei secoli, dai filari della Pianura Padana ai versanti terrazzati dell’Anti Atlante marocchino.
 
@@ -27,14 +33,7 @@ Studio come l’agricoltura modifica il paesaggio nel corso dei secoli, dai fila
 :::
 
 <div class="links"><a href="research.html">La mia ricerca →</a><a href="mailto:filippo.brandolini@unimi.it">Scrivimi ↗</a></div>
-::::
-
-:::: {.art}
-<img src="../images/terraces.svg" width="760" height="640" alt="Illustrazione di un versante terrazzato con case rurali">
-
-<div class="caption"><span>Fig. 01</span><span>Paesaggi terrazzati</span></div>
-::::
-:::::
+::::::
 
 ::: {.band}
 [MSCA 2027]{.eyebrow}
