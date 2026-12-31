@@ -7,32 +7,36 @@ slug: ""
 pageclass: home
 ---
 
-:::::: {.hero}
-::::: {.identity}
-<div class="portrait"><img src="images/filippo-brandolini.webp" width="160" height="160" alt="Filippo Brandolini"></div>
+```{=html}
+<section class="panorama"><figure class="current"><img src="images/field/IMG_20261111_121454040_HDR.webp" alt="A stone tower above a rocky escarpment"><figcaption>Western Anti-Atlas · Morocco</figcaption></figure><figure class=""><img src="images/field/IMG_20210325_102419.webp" alt="Terraces across a wooded hillside"><figcaption>Vetto d’Enza · Northern Apennines</figcaption></figure><figure class=""><img src="images/field/IMG_20261110_114959002_HDR.webp" alt="Stone buildings against mountain ridges"><figcaption>Western Anti-Atlas · Morocco</figcaption></figure><figure class=""><img src="images/field/IMG_20210325_113122.webp" alt="Trees and vines beside dry stone walls"><figcaption>Vetto d’Enza · Northern Apennines</figcaption></figure><div class="lead"><div class="eyebrow">University of Milan · Earth Sciences</div><h1>How do past societies shape the landscapes of today?</h1></div>
+<div class="pager"><button class="prev" aria-label="Previous">←</button><output>01 / 04</output><button class="next" aria-label="Next">→</button><button class="play" aria-label="Pause">Ⅱ</button><span>Western Anti-Atlas · Morocco</span></div></section>
+<script defer src="assets/gallery.js"></script>
+<section class="statement"><h2>Landscapes through time</h2><div><p>I’m Filippo Brandolini, a tenure-track Assistant Professor of Physical Geography and Geomorphology at the University of Milan. I study how people chose where to settle and farm, and how historical land use still shapes soils, vegetation and carbon storage.</p><a href="cv.html">National Geographic Explorer · Two-time MSCA fellow ↗</a></div></section>
+```
 
-:::: {.details}
-::: {.eyebrow}
-University of Milan · Earth Sciences
-:::
+## Research themes
 
-# Filippo Brandolini
+```{=html}
+<div class="tiles">
+<a href="research.html#landscapes"><img src="images/field/IMG_20261110_114959002_HDR.webp" alt=""><strong>Historical landscapes</strong><span>How did people choose where to settle, grow food and store their harvests?</span></a>
+<a href="research.html#geoarchaeology"><img src="images/field/IMG_20210325_102900.webp" alt=""><strong>Geoarchaeology</strong><span>How can we distinguish human earthworks from natural changes in a slope?</span></a>
+<a href="research.html#ecosystem-services"><img src="images/field/IMG_20261114_102048432.webp" alt=""><strong>Ecosystem services</strong><span>How do historical land uses affect soil retention and carbon storage today?</span></a>
+<a href="research.html#agroforestry"><img src="images/field/IMG_20210325_113122.webp" alt=""><strong>Agroforestry &amp; terraces</strong><span>What can old tree rows and terrace walls tell us about past farming systems?</span></a>
+</div>
+```
 
-::: {.intro}
-Tenure-track Assistant Professor of Physical Geography and Geomorphology
-:::
+## Methodological expertise
 
-::::
-:::::
-
-::: {.bio}
-I study how farming shapes the land over centuries, from the tree-lined fields of the Po Plain to the terraced hillsides of Morocco’s Anti-Atlas.
-
-[National Geographic Explorer · Two-time MSCA fellow](cv.html)
-:::
-
-<div class="links"><a href="research.html">Explore my research →</a><a href="mailto:filippo.brandolini@unimi.it">Email me ↗</a></div>
-::::::
+```{=html}
+<div class="tech">
+<a href="research.html#gis"><img width="46" height="46" alt="" src="assets/gis.svg"><strong>GIS &amp; historical mapping</strong><span>Historic Landscape Characterisation</span></a>
+<a href="research.html#remote-sensing"><img width="46" height="46" alt="" src="assets/remote.svg"><strong>Remote sensing</strong><span>Satellite imagery, aerial photography and LiDAR</span></a>
+<a href="research.html#spatial-analysis"><img width="46" height="46" alt="" src="assets/points.svg"><strong>Spatial analysis &amp; statistics</strong><span>Point pattern analysis and cluster processes</span></a>
+<a href="research.html#modelling"><img width="46" height="46" alt="" src="assets/models.svg"><strong>Environmental modelling</strong><span>Ecosystem services and land-use scenarios</span></a>
+<a href="research.html#geoai"><img width="46" height="46" alt="" src="assets/geoai.svg"><strong>GeoAI &amp; machine learning</strong><span>Terrain classification and field validation</span></a>
+<a href="research.html#fieldwork"><img width="46" height="46" alt="" src="assets/field.svg"><strong>Geoarchaeological fieldwork</strong><span>Geoarchaeology and landscape survey</span></a>
+</div>
+```
 
 ::: {.band}
 [Work with me]{.eyebrow}
@@ -42,40 +46,3 @@ Looking for a fellowship supervisor or a research partner in Milan?
 [Explore collaborations →](collaboration.html)
 :::
 
-## Research themes
-
-::::: {.columns}
-:::: {}
-[01 / Northern Apennines]{.eyebrow}
-
-### [Medieval terraces](research.html#matilda)
-
-When did farmers first build the steps that still shape the slopes around Vetto d’Enza?
-::::
-:::: {}
-[02 / Western Anti-Atlas]{.eyebrow}
-
-### [Amazigh landscapes](research.html#ertalas)
-
-What can the location of collective granaries tell us about access to farmland and water?
-::::
-:::: {}
-[03 / Po Plain]{.eyebrow}
-
-### [Trees among crops](research.html#rhecast)
-
-How much carbon could we store by reintroducing rows of trees into arable fields?
-::::
-:::::
-
-## Selected papers
-
-[2026 · Antiquity]{.eyebrow}
-
-[Beyond fortified granaries: the Amazigh historical landscapes of the western Anti-Atlas (Morocco) ↗](https://doi.org/10.15184/aqy.2026.10495)
-
-[2025 · Scientific Reports]{.eyebrow}
-
-[Geoarchaeology reveals development of terrace farming in the Northern Apennines during the Medieval Climate Anomaly ↗](https://doi.org/10.1038/s41598-025-08396-2)
-
-[Browse publications →](publications.html)

@@ -8,32 +8,36 @@ slug: ""
 pageclass: home
 ---
 
-:::::: {.hero}
-::::: {.identity}
-<div class="portrait"><img src="../images/filippo-brandolini.webp" width="160" height="160" alt="Filippo Brandolini"></div>
+```{=html}
+<section class="panorama"><figure class="current"><img src="../images/field/IMG_20261111_121454040_HDR.webp" alt="Torre in pietra sulla scarpata rocciosa"><figcaption>Anti Atlante occidentale · Marocco</figcaption></figure><figure class=""><img src="../images/field/IMG_20210325_102419.webp" alt="Terrazzi su un versante boscoso"><figcaption>Vetto d’Enza · Appennino settentrionale</figcaption></figure><figure class=""><img src="../images/field/IMG_20261110_114959002_HDR.webp" alt="Edifici in pietra e rilievi sullo sfondo"><figcaption>Anti Atlante occidentale · Marocco</figcaption></figure><figure class=""><img src="../images/field/IMG_20210325_113122.webp" alt="Alberi e viti vicino ai muri a secco"><figcaption>Vetto d’Enza · Appennino settentrionale</figcaption></figure><div class="lead"><div class="eyebrow">Università di Milano · Scienze della Terra</div><h1>Quali tracce del passato restano nei paesaggi di oggi?</h1></div>
+<div class="pager"><button class="prev" aria-label="Indietro">←</button><output>01 / 04</output><button class="next" aria-label="Avanti">→</button><button class="play" aria-label="Pause">Ⅱ</button><span>Anti Atlante occidentale · Marocco</span></div></section>
+<script defer src="../assets/gallery.js"></script>
+<section class="statement"><h2>Paesaggi nel tempo</h2><div><p>Sono Filippo Brandolini, ricercatore in tenure track in Geografia fisica e Geomorfologia all’Università degli Studi di Milano. Studio come le comunità sceglievano dove abitare e coltivare. Indago gli effetti delle pratiche agricole del passato sul suolo, sulla vegetazione e sullo stoccaggio del carbonio.</p><a href="cv.html">National Geographic Explorer · Due fellowship MSCA ↗</a></div></section>
+```
 
-:::: {.details}
-::: {.eyebrow}
-Università di Milano · Scienze della Terra
-:::
+## Temi di ricerca
 
-# Filippo Brandolini
+```{=html}
+<div class="tiles">
+<a href="research.html#landscapes"><img src="../images/field/IMG_20261110_114959002_HDR.webp" alt=""><strong>Paesaggi storici</strong><span>Come si sceglieva dove abitare, coltivare e conservare i raccolti?</span></a>
+<a href="research.html#geoarchaeology"><img src="../images/field/IMG_20210325_102900.webp" alt=""><strong>Geoarcheologia</strong><span>Come distinguere gli interventi umani dalle trasformazioni naturali di un versante?</span></a>
+<a href="research.html#ecosystem-services"><img src="../images/field/IMG_20261114_102048432.webp" alt=""><strong>Servizi ecosistemici</strong><span>Quali pratiche agricole storiche possono limitare l’erosione e favorire lo stoccaggio del carbonio?</span></a>
+<a href="research.html#agroforestry"><img src="../images/field/IMG_20210325_113122.webp" alt=""><strong>Agroforestazione e terrazzi</strong><span>Come si ricostruiscono le pratiche agricole del passato a partire da filari e muri a secco?</span></a>
+</div>
+```
 
-::: {.intro}
-Ricercatore in tenure track in Geografia fisica e Geomorfologia
-:::
+## Competenze metodologiche
 
-::::
-:::::
-
-::: {.bio}
-Studio come l’agricoltura modifica il paesaggio nel corso dei secoli, dai filari della Pianura Padana ai versanti terrazzati dell’Anti Atlante marocchino.
-
-[National Geographic Explorer · Due borse MSCA](cv.html)
-:::
-
-<div class="links"><a href="research.html">La mia ricerca →</a><a href="mailto:filippo.brandolini@unimi.it">Scrivimi ↗</a></div>
-::::::
+```{=html}
+<div class="tech">
+<a href="research.html#gis"><img width="46" height="46" alt="" src="../assets/gis.svg"><strong>GIS e cartografia storica</strong><span>Historic Landscape Characterisation</span></a>
+<a href="research.html#remote-sensing"><img width="46" height="46" alt="" src="../assets/remote.svg"><strong>Telerilevamento</strong><span>Immagini satellitari, foto aeree e LiDAR</span></a>
+<a href="research.html#spatial-analysis"><img width="46" height="46" alt="" src="../assets/points.svg"><strong>Analisi e statistica spaziale</strong><span>Point pattern analysis e processi di aggregazione</span></a>
+<a href="research.html#modelling"><img width="46" height="46" alt="" src="../assets/models.svg"><strong>Modellistica ambientale</strong><span>Servizi ecosistemici e scenari d’uso del suolo</span></a>
+<a href="research.html#geoai"><img width="46" height="46" alt="" src="../assets/geoai.svg"><strong>GeoAI e machine learning</strong><span>Classificazione del terreno e validazione sul campo</span></a>
+<a href="research.html#fieldwork"><img width="46" height="46" alt="" src="../assets/field.svg"><strong>Rilievo geoarcheologico</strong><span>Geoarcheologia e ricognizione del paesaggio</span></a>
+</div>
+```
 
 ::: {.band}
 [Collaborazioni]{.eyebrow}
@@ -43,40 +47,3 @@ Cerchi un supervisore per una fellowship o un partner per un progetto internazio
 [Parliamone →](collaboration.html)
 :::
 
-## Temi di ricerca
-
-::::: {.columns}
-:::: {}
-[01 / Appennino settentrionale]{.eyebrow}
-
-### [Terrazzi medievali](research.html#matilda)
-
-Quando sono stati costruiti i terrazzamenti che ancora oggi modellano i versanti di Vetto d’Enza?
-::::
-:::: {}
-[02 / Anti Atlante occidentale]{.eyebrow}
-
-### [Paesaggi amazigh](research.html#ertalas)
-
-Cosa racconta la posizione dei granai collettivi sull’accesso ai campi e all’acqua?
-::::
-:::: {}
-[03 / Pianura Padana]{.eyebrow}
-
-### [La coltura promiscua](research.html#rhecast)
-
-Quanto carbonio potremmo accumulare reintroducendo filari alberati nei seminativi?
-::::
-:::::
-
-## Articoli in evidenza
-
-[2026 · Antiquity]{.eyebrow}
-
-[Beyond fortified granaries: the Amazigh historical landscapes of the western Anti-Atlas (Morocco) ↗](https://doi.org/10.15184/aqy.2026.10495)
-
-[2025 · Scientific Reports]{.eyebrow}
-
-[Geoarchaeology reveals development of terrace farming in the Northern Apennines during the Medieval Climate Anomaly ↗](https://doi.org/10.1038/s41598-025-08396-2)
-
-[Sfoglia le pubblicazioni →](publications.html)

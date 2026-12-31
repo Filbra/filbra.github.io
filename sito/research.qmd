@@ -1,48 +1,134 @@
 ---
-title: "Research and fieldwork"
-description: "Agricultural terraces, soil erosion, agroforestry and geoarchaeological fieldwork in Italy, Morocco and Spain."
+title: "Landscape research and spatial analysis"
+description: "Ecosystem services in historical landscapes, soil erosion, agroforestry, carbon storage and archaeological point pattern analysis. GIS, remote sensing and GeoAI."
 lang: en
 filelink: research.html
 slug: "research.html"
 pageclass: research
 ---
 
-[Research / Fieldwork]{.eyebrow}
+[University of Milan · Earth Sciences]{.eyebrow}
 
-# Agricultural landscapes through time
+# Research & methods
 
 ::: {.intro}
-A terrace wall can survive long after the last harvest. My research asks what else persists in the soil, in the paths of runoff and in the distribution of trees.
+A terrace wall, a row of trees or a cluster of settlements can tell us how people used the land. I combine field evidence with maps and spatial models to investigate what persists over time.
 :::
 
-## MATILDA {#matilda}
+::: {.jump}
+[Research interests](#themes) [Methodological expertise](#methods) [Projects](#projects)
+:::
+
+## Research interests {#themes}
+
+### Historical landscapes {#landscapes}
+
+I study the relationship between landforms and human decisions, from the settlement of river plains to collective grain storage in the Anti-Atlas. I compare the location of sites with access to water, farmland and routes.
+
+### Geoarchaeology {#geoarchaeology}
+
+I investigate landforms built or reshaped by people. Terrace walls, sediment layers and buried soils help me reconstruct when a slope was modified, how it was maintained and what happened after farming ceased.
+
+### Ecosystem services {#ecosystem-services}
+
+I study the ecosystem services associated with historical agricultural landscapes. I compare past and present land use with potential restoration scenarios to assess how field boundaries, terraces and tree rows affect erosion, sediment redistribution and carbon storage.
+
+### Agroforestry & terraces {#agroforestry}
+
+I investigate how farmers combined trees and crops on the same land and adapted hillsides for cultivation. I trace the history of tree rows in the Po Plain and compare terraced landscapes in the northern Apennines and Morocco.
+
+## Methodological expertise {#methods}
+
+::: {.expert}
+### GIS & historical mapping {#gis .ico-gis}
+
+Historic Landscape Characterisation
+
+I georeference historical maps in QGIS, digitise field boundaries and compare land parcels across dates. I use Historic Landscape Characterisation (HLC) to group areas with similar histories and derive spatial variables for erosion models.
+:::
+
+::: {.expert}
+### Remote sensing {#remote-sensing .ico-remote}
+
+Satellite imagery, aerial photography and LiDAR
+
+I compare historical aerial photographs and declassified satellite images with recent imagery to trace changes in fields and settlements. I use LiDAR terrain models to look for breaks in slope beneath woodland and plan field checks.
+:::
+
+::: {.expert}
+### Spatial analysis & statistics {#spatial-analysis .ico-points}
+
+Point pattern analysis and cluster processes
+
+I use point pattern analysis to study the distribution of settlements, funerary monuments and collective granaries. I model how site density varies with environmental factors such as landform and slope. I use spatial point processes, including the Neyman–Scott cluster process, to examine clustering at different distances.
+:::
+
+::: {.expert}
+### Environmental modelling {#modelling .ico-models}
+
+Ecosystem services and land-use scenarios
+
+I use RUSLE to estimate soil loss and USPED to map erosion and deposition. For historical agroforestry systems, I combine land-use records with Monte Carlo simulations to estimate carbon stocks and quantify uncertainty across management scenarios.
+:::
+
+::: {.expert}
+### GeoAI & machine learning {#geoai .ico-geoai}
+
+Terrain classification and field validation
+
+I train Random Forest classifiers on terrain variables to map potential agricultural terraces. I compare predictions with independently mapped walls and examine which terrain features help distinguish terraces from natural slopes.
+:::
+
+::: {.expert}
+### Geoarchaeological fieldwork {#fieldwork .ico-field}
+
+Geoarchaeology and landscape survey
+
+I design survey transects, map structures in QField and document soil and sediment profiles. I combine stratigraphic observations with sampling for geochemical analysis and luminescence dating to reconstruct the sequence of construction and maintenance.
+:::
+
+[Discuss a collaboration →](collaboration.html)
+
+## Research projects {#projects}
+
+### MATILDA {#matilda}
 
 [Northern Apennines · National Geographic Society]{.eyebrow}
 
 I lead MATILDA, a study of medieval agricultural terraces in the northern Apennines. We compare high-resolution terrain models with soil profiles and geochemical evidence to reconstruct how farmers built and maintained terraces. Local knowledge helps us interpret features that are hard to recognise under woodland.
 
-[Read the study on the northern Apennines ↗](https://doi.org/10.1038/s41598-025-08396-2)
 
-## ERTALAS {#ertalas}
+
+```{=html}
+<figure class="study"><img loading="lazy" src="images/field/IMG_20210325_102900.webp" alt="A gap in a dry stone retaining wall at Vetto d’Enza, Italy."><figcaption>A gap in a dry stone retaining wall at Vetto d’Enza, Italy.</figcaption></figure>
+```
+
+### ERTALAS {#ertalas}
 
 [Western Anti-Atlas · University of Milan]{.eyebrow}
 
 I lead fieldwork in Morocco with colleagues from Université Ibn Zohr. Around Aït Baha, we map terraced fields, argan trees and collective granaries known as *igoudar*. Comparing these features with slope and drainage patterns helps us examine how communities managed scarce water and protected their harvests.
 
-[Field report in Antiquity ↗](https://doi.org/10.15184/aqy.2026.10495)
 
-## RhECAST {#rhecast}
+
+```{=html}
+<figure class="study"><img loading="lazy" src="images/field/IMG_20261114_102048432.webp" alt="Terraced fields and palms in the western Anti-Atlas, Morocco."><figcaption>Terraced fields and palms in the western Anti-Atlas, Morocco.</figcaption></figure>
+```
+
+### RhECAST {#rhecast}
 
 [2024–2026 · MSCA Global Fellowship · MIT / Milan]{.eyebrow}
 
 I used historic land records and spatial models to test how restoring tree rows in the Po-Venetian Plain could change carbon storage. The starting point was *coltura promiscua*, a farming system in which arable crops shared fields with trees, often supporting grapevines.
 
-[CORDIS ↗](https://cordis.europa.eu/project/id/101105219) · [Scientific Reports ↗](https://doi.org/10.1038/s41598-025-18950-7)
+[CORDIS ↗](https://cordis.europa.eu/project/id/101105219)
 
-## HiLSS {#hilss}
+### HiLSS {#hilss}
 
 [2020–2022 · MSCA Individual Fellowship · Newcastle University]{.eyebrow}
 
 How did changes in land use affect soil loss? I compared historical landscape maps with erosion models in the Tuscan-Emilian Apennines and Galicia, Spain.
 
 [CORDIS ↗](https://cordis.europa.eu/project/id/890561) · [GitHub ↗](https://github.com/Filbra/HLC-RUSLE-HiLSS-Project)
+
+

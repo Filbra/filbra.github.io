@@ -33,7 +33,7 @@ Mandami una breve descrizione dell’idea, il bando con la scadenza e un link al
 
 ## Progetti di ricerca internazionali {#projects}
 
-Mi interessa collaborare con gruppi di ricerca di altri Paesi per preparare proposte congiunte, condurre studi comparativi e organizzare campagne sul campo. Posso contribuire con indagini geoarcheologiche, analisi di cartografia storica, GIS e modelli spaziali dell’erosione del suolo e dello stoccaggio del carbonio.
+Mi interessa collaborare con gruppi di ricerca di altri Paesi per preparare proposte congiunte, condurre studi comparativi e organizzare campagne sul campo. Posso contribuire con rilievi sul campo, GIS, telerilevamento e [analisi dei pattern spaziali](research.html#spatial-analysis). Studio inoltre i [servizi ecosistemici](research.html#ecosystem-services) dei paesaggi agrari storici, in particolare la protezione del suolo e lo stoccaggio del carbonio.
 
 Potremmo, per esempio, confrontare gli effetti dei terrazzamenti sul deflusso delle acque in climi diversi, partendo dalle mie ricerche nell’[Appennino settentrionale](research.html#matilda) e nell’[Anti Atlante marocchino](research.html#ertalas). Mi interessa anche confrontare i sistemi agroforestali storici di regioni diverse.
 

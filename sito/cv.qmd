@@ -9,6 +9,10 @@ pageclass: cv
 
 [Academic profile]{.eyebrow}
 
+```{=html}
+<div class="portrait"><img src="images/filippo-brandolini.webp" alt="Filippo Brandolini"></div>
+```
+
 # Filippo Brandolini
 
 ::: {.intro}

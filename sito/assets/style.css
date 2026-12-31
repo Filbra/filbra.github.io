@@ -82,3 +82,65 @@ main img{max-width:100%}
 .identity .intro{font-size:21px}
 .home .hero .bio{margin-top:24px}
 }
+
+/* Field photography */
+main.home{margin-top:0}
+.panorama{position:relative;isolation:isolate;color:white;min-height:clamp(410px,37vw,535px);display:flex;align-items:center;background:#24372f}
+.panorama figure,.panorama figure img,.panorama:after{position:absolute;inset:0;width:100%;height:100%;margin:0;object-fit:cover;object-position:50% 35%}
+.panorama figure{opacity:0;transition:opacity 1s;z-index:-2}
+.panorama figure.current{opacity:1}
+.panorama:after{content:"";z-index:-1;background:linear-gradient(90deg,#091b18ce,transparent 83%),linear-gradient(transparent 65%,#0a1616ab)}
+.panorama figcaption{position:absolute;bottom:22px;right:4%;z-index:2;background:#11251fe6;padding:3px 9px;font-size:13px}
+.panorama figure{z-index:-2}
+.panorama figcaption{display:none}
+.panorama .lead{padding:42px 5% 90px}
+.panorama h1{font-size:clamp(43px,4.35vw,69px);max-width:17ch;margin:18px 0 0;letter-spacing:-.04em}
+.panorama .eyebrow{color:white}
+.pager{position:absolute;inset:auto 5% 20px;display:flex;align-items:center;gap:12px;font:14px var(--sans,Arial)}
+.pager button{border:1px solid #ffffff99;color:white;background:#15292155;border-radius:50%;width:39px;height:39px;font-size:19px;cursor:pointer}
+.pager button:hover{background:#19392f}
+.pager .play{font-size:13px}
+.pager span{margin-left:auto;text-align:right}
+.statement{display:grid;grid-template-columns:1fr 2fr;gap:5%;padding-top:42px}
+.statement h2{border:0;margin:0;padding:0}
+.statement p{margin:0 0 13px}
+.tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.tiles img{display:block;width:100%;aspect-ratio:1.55;object-fit:cover}
+.tiles a{text-decoration:none}.tiles strong{display:block;font:480 26px/1.1 var(--serif);letter-spacing:-.035em;margin:15px 0 8px}
+.tiles span{font-size:16px;line-height:1.45;display:block}
+.study{margin:26px 0}
+.study img{width:100%;display:block}
+.study figcaption{font-size:15px;margin-top:10px}
+.sheet{display:block;overflow:hidden;position:relative;background:white}
+.sheet img{position:absolute;max-width:none;height:auto}
+.walls{aspect-ratio:362/207}.walls img{width:121.55%;left:-10.99%;top:-150.24%}
+.chart{aspect-ratio:360/188}.chart img{width:122.22%;left:-11.11%;top:-126%}
+.cv .portrait{float:right;margin:0 0 18px 25px}
+@media(max-width:940px){.tiles{grid-template-columns:1fr 1fr}.statement{display:block}.statement h2{margin-bottom:20px}}
+@media(max-width:620px){.tiles{grid-template-columns:1fr}.panorama h1{font-size:clamp(32px,8vw,44px)}.panorama .lead{padding-bottom:115px}.pager{flex-wrap:wrap;gap:8px}.pager span{width:100%;text-align:left}.cv .portrait{float:none;margin:0 0 15px}.panorama:after{background:linear-gradient(#041e185c,#091715a8)}}
+@media(prefers-reduced-motion:reduce){.panorama figure{transition:none}}
+.tech{display:grid;grid-template-columns:repeat(3,1fr);gap:30px}
+.tech a{display:grid;grid-template-columns:46px 1fr;gap:4px 16px;text-decoration:none;align-content:start}
+.tech img{grid-row:span 2}
+.tech strong{font:500 24px/1.1 var(--serif);letter-spacing:-.03em}
+.tech span,.research .jump{font-size:15px;line-height:1.55}
+.research .jump a{display:inline-block;margin:0 20px 8px 0;color:var(--red)}
+.research h3{margin-top:30px}
+.research .result{font:500 1.4em var(--serif);color:var(--red)}
+@media(max-width:940px){.tech{grid-template-columns:1fr;gap:24px}}
+.research .expert{padding-left:78px;border-bottom:1px solid var(--line);padding-bottom:10px;margin-bottom:26px}
+.research .expert h3{position:relative;margin:28px 0 6px}
+.expert h3:before{content:"";position:absolute;left:-78px;top:0;width:54px;height:54px;background:var(--ico) center / contain no-repeat}
+.ico-gis{--ico:url(gis.svg)}
+.ico-remote{--ico:url(remote.svg)}
+.ico-points{--ico:url(points.svg)}
+.ico-models{--ico:url(models.svg)}
+.ico-geoai{--ico:url(geoai.svg)}
+.ico-field{--ico:url(field.svg)}
+.expert h3+p{color:var(--red);margin:4px 0 12px;font-weight:550;font-size:15px}
+.tech a{padding:10px 0}
+.tech a:hover strong,.tiles a:hover strong{text-decoration:underline;text-underline-offset:4px}
+.tech strong{font-size:clamp(21px,1.8vw,25px)}
+.tiles a,.tech a{min-width:0}
+@media(min-width:700px) and (max-width:1070px){.tech{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:600px){.research .expert{padding-left:0}.expert h3:before{position:static;display:block;margin-bottom:12px;width:42px;height:42px}.research .expert h3{font-size:26px}}

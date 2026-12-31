@@ -32,7 +32,7 @@ Send me a short outline of your idea, the fellowship and deadline you have in mi
 
 ## International research projects {#projects}
 
-I welcome joint proposals, comparative studies and fieldwork with research teams in other countries. I can contribute geoarchaeological field surveys, historical map analysis, GIS and spatial modelling of soil erosion and carbon storage.
+I welcome joint proposals, comparative studies and fieldwork with research teams in other countries. I can contribute field surveys, GIS, remote sensing and [point pattern analysis](research.html#spatial-analysis). I also model [ecosystem services](research.html#ecosystem-services), including soil retention and carbon storage in historical agricultural landscapes.
 
 One way to collaborate would be to compare how terraces influence runoff across different climates. My work in the [northern Apennines](research.html#matilda) and [Morocco’s Anti-Atlas](research.html#ertalas) offers two starting points. I’m also interested in comparing historical agroforestry systems across regions.
 

@@ -1,6 +1,6 @@
 ---
-title: "Ricerca e attività sul campo"
-description: "Terrazzamenti, erosione, agroforestazione e campagne geoarcheologiche in Italia, Marocco e Spagna."
+title: "Paesaggi storici e analisi spaziale"
+description: "Servizi ecosistemici dei paesaggi storici, erosione e carbonio. GIS, telerilevamento, GeoAI e analisi dei pattern spaziali in archeologia."
 lang: it
 italiano: true
 filelink: research.html
@@ -8,42 +8,128 @@ slug: "research.html"
 pageclass: research
 ---
 
-[Ricerca / Attività sul campo]{.eyebrow}
+[Università di Milano · Scienze della Terra]{.eyebrow}
 
-# Paesaggi agrari nel tempo
+# Ricerca e metodi
 
 ::: {.intro}
-Un muro a secco può sopravvivere per secoli all’ultimo raccolto. Studio quali altre tracce restano nei suoli, nei percorsi dell’acqua e nella distribuzione degli alberi.
+Un muro a secco, un filare o un gruppo di insediamenti raccontano come le comunità hanno usato il territorio. Integro dati raccolti sul campo, mappe e modelli spaziali per capire quali tracce rimangono nel tempo.
 :::
 
-## MATILDA {#matilda}
+::: {.jump}
+[Temi di ricerca](#themes) [Competenze metodologiche](#methods) [Progetti](#projects)
+:::
+
+## Temi di ricerca {#themes}
+
+### Paesaggi storici {#landscapes}
+
+Studio il rapporto tra forme del rilievo e scelte delle comunità, dagli insediamenti nelle pianure alluvionali ai granai collettivi dell’Anti Atlante. Metto in relazione la posizione dei siti con l’accesso all’acqua, ai campi e alle vie di comunicazione.
+
+### Geoarcheologia {#geoarchaeology}
+
+Studio le forme del paesaggio costruite o rimodellate dalle comunità umane. Leggo insieme muri a secco, depositi e suoli sepolti per ricostruire quando un versante è stato trasformato, come veniva mantenuto e cosa è accaduto dopo l’abbandono.
+
+### Servizi ecosistemici {#ecosystem-services}
+
+Studio i servizi ecosistemici associati ai paesaggi agrari storici. Confronto gli usi del suolo del passato e del presente con scenari di ripristino per valutare il ruolo di confini agrari, terrazzi e filari nell’erosione, nella redistribuzione dei sedimenti e nello stoccaggio del carbonio.
+
+### Agroforestazione e terrazzi {#agroforestry}
+
+Studio come gli agricoltori integravano alberi e colture nello stesso campo e adattavano i versanti alla coltivazione. Ricostruisco la storia dei filari in Pianura Padana e confronto i paesaggi terrazzati dell’Appennino settentrionale e del Marocco.
+
+## Competenze metodologiche {#methods}
+
+::: {.expert}
+### GIS e cartografia storica {#gis .ico-gis}
+
+Historic Landscape Characterisation
+
+Georeferenzio le mappe storiche in QGIS, digitalizzo i confini dei campi e confronto le particelle in epoche diverse. Con la Historic Landscape Characterisation (HLC) classifico le aree in base alla loro evoluzione e ricavo variabili spaziali per i modelli di erosione.
+:::
+
+::: {.expert}
+### Telerilevamento {#remote-sensing .ico-remote}
+
+Immagini satellitari, foto aeree e LiDAR
+
+Confronto fotografie aeree storiche e immagini satellitari declassificate con acquisizioni recenti per seguire le trasformazioni di campi e insediamenti. Uso modelli del terreno da LiDAR per individuare rotture di pendenza sotto il bosco e pianificare le verifiche sul campo.
+:::
+
+::: {.expert}
+### Analisi e statistica spaziale {#spatial-analysis .ico-points}
+
+Point pattern analysis e processi di aggregazione
+
+Uso la point pattern analysis per studiare la distribuzione di insediamenti, monumenti funerari e granai collettivi. Modello come varia la densità dei siti in funzione di fattori ambientali, tra cui morfologia e pendenza. Uso processi puntuali spaziali, incluso il processo di aggregazione di Neyman–Scott, per analizzare i raggruppamenti a distanze diverse.
+:::
+
+::: {.expert}
+### Modellistica ambientale {#modelling .ico-models}
+
+Servizi ecosistemici e scenari d’uso del suolo
+
+Uso RUSLE per stimare la perdita di suolo e USPED per cartografare erosione e deposizione. Per i sistemi agroforestali storici integro dati sull’uso del suolo e simulazioni Monte Carlo per stimare gli stock di carbonio e quantificare l’incertezza in diversi scenari di gestione.
+:::
+
+::: {.expert}
+### GeoAI e machine learning {#geoai .ico-geoai}
+
+Classificazione del terreno e validazione sul campo
+
+Addestro classificatori Random Forest su variabili morfometriche per individuare possibili terrazzamenti agricoli. Confronto le previsioni con rilievi indipendenti dei muri e valuto quali caratteristiche del terreno aiutano a distinguere i terrazzi dai versanti naturali.
+:::
+
+::: {.expert}
+### Rilievo geoarcheologico {#fieldwork .ico-field}
+
+Geoarcheologia e ricognizione del paesaggio
+
+Progetto transetti di ricognizione, cartografo le strutture con QField e documento profili di suolo e successioni sedimentarie. Integro osservazioni stratigrafiche e campionamenti per analisi geochimiche e datazioni a luminescenza per ricostruire le fasi di costruzione e manutenzione.
+:::
+
+[Proponimi una collaborazione →](collaboration.html)
+
+## Progetti di ricerca {#projects}
+
+### MATILDA {#matilda}
 
 [Appennino settentrionale · National Geographic Society]{.eyebrow}
 
 Coordino MATILDA, un progetto sui terrazzamenti agricoli medievali dell’Appennino settentrionale. Confrontiamo modelli del terreno ad alta risoluzione, profili pedologici e dati geochimici per ricostruire la costruzione e la manutenzione dei terrazzi. Le conoscenze delle comunità locali ci aiutano a interpretare le strutture oggi nascoste dal bosco.
 
-[Leggi lo studio sull’Appennino settentrionale ↗](https://doi.org/10.1038/s41598-025-08396-2)
 
-## ERTALAS {#ertalas}
+
+```{=html}
+<figure class="study"><img loading="lazy" src="../images/field/IMG_20210325_102900.webp" alt="Una breccia nel muro a secco di un terrazzo a Vetto d’Enza."><figcaption>Una breccia nel muro a secco di un terrazzo a Vetto d’Enza.</figcaption></figure>
+```
+
+### ERTALAS {#ertalas}
 
 [Anti Atlante occidentale · Università degli Studi di Milano]{.eyebrow}
 
 Coordino le ricerche in Marocco insieme ai colleghi dell’Université Ibn Zohr. Nei dintorni di Aït Baha rileviamo campi terrazzati, alberi di argan e granai collettivi, gli *igoudar*. Confrontiamo la loro distribuzione con le pendenze e il reticolo idrografico per capire come le comunità gestissero le risorse idriche e proteggessero i raccolti.
 
-[Il contributo su Antiquity ↗](https://doi.org/10.15184/aqy.2026.10495)
 
-## RhECAST {#rhecast}
+
+```{=html}
+<figure class="study"><img loading="lazy" src="../images/field/IMG_20261114_102048432.webp" alt="Campi terrazzati e palme nell’Anti Atlante occidentale, Marocco."><figcaption>Campi terrazzati e palme nell’Anti Atlante occidentale, Marocco.</figcaption></figure>
+```
+
+### RhECAST {#rhecast}
 
 [2024–2026 · MSCA Global Fellowship · MIT / Milano]{.eyebrow}
 
 Ho usato fonti agrarie storiche e modelli spaziali per stimare quanto carbonio si potrebbe accumulare ripristinando i filari nella Pianura Padano-Veneta. Il punto di partenza è la *coltura promiscua*, che associava seminativi e alberi, spesso utilizzati come sostegni vivi per le viti.
 
-[CORDIS ↗](https://cordis.europa.eu/project/id/101105219) · [Scientific Reports ↗](https://doi.org/10.1038/s41598-025-18950-7)
+[CORDIS ↗](https://cordis.europa.eu/project/id/101105219)
 
-## HiLSS {#hilss}
+### HiLSS {#hilss}
 
 [2020–2022 · MSCA Individual Fellowship · Newcastle University]{.eyebrow}
 
 Come è cambiata la perdita di suolo al variare delle pratiche agricole? Ho confrontato cartografie storiche e modelli di erosione nell’Appennino tosco-emiliano e in Galizia, in Spagna.
 
 [CORDIS ↗](https://cordis.europa.eu/project/id/890561) · [GitHub ↗](https://github.com/Filbra/HLC-RUSLE-HiLSS-Project)
+
+
