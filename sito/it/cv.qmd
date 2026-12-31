@@ -20,7 +20,7 @@ pageclass: cv
 Mi sono formato come archeologo e ho conseguito il dottorato in Scienze ambientali all’Università degli Studi di Milano. Oggi mi occupo di geomorfologia e storia ambientale dei paesaggi agrari.
 :::
 
-[ORCID ↗](https://orcid.org/0000-0001-7970-8578) · [Scopus ↗](https://www.scopus.com/authid/detail.uri?authorId=57201781106) · [UNIMI ↗](https://expertise.unimi.it/resource/person/35209)
+[ORCID](https://orcid.org/0000-0001-7970-8578) · [Scopus](https://www.scopus.com/authid/detail.uri?authorId=57201781106) · [UNIMI](https://expertise.unimi.it/resource/person/35209)
 
 ## Esperienze di ricerca
 
@@ -30,11 +30,11 @@ Ricercatore in tenure track in Geografia fisica e Geomorfologia, Dipartimento di
 
 **2024–2026 · MIT / Università degli Studi di Milano**
 
-Marie Skłodowska-Curie Global Fellow al MIT di Cambridge, Massachusetts (2024–2025), e a Milano (2026). Nel 2026 sono stato anche Research Affiliate presso il Center for Sustainability Science and Strategy del MIT.
+[Marie Skłodowska-Curie Global Fellow](https://cordis.europa.eu/project/id/101105219) al MIT di Cambridge, Massachusetts (2024–2025), e a Milano (2026). Nel 2026 sono stato anche Research Affiliate presso il [MIT Center for Sustainability Science and Strategy](https://cs3.mit.edu/).
 
 **2020–2023 · Newcastle University**
 
-Marie Skłodowska-Curie Individual Fellow (2020–2022) e Research Associate (2023) presso il Centre for Landscape.
+[Marie Skłodowska-Curie Individual Fellow](https://cordis.europa.eu/project/id/890561) (2020–2022) e Research Associate (2023) presso il Centre for Landscape.
 
 ## Formazione
 
@@ -42,7 +42,7 @@ Università degli Studi di Milano · Dottorato in Scienze ambientali (2020), spe
 
 ## Abilitazioni e incarichi
 
-- National Geographic Explorer (2026).
+- [National Geographic Explorer](https://explorers.nationalgeographic.org/directory/filippo-brandolini) (2026).
 - Associate Editor, *Journal of Maps*, dal 2025.
 - Abilitazione scientifica nazionale alla seconda fascia in Archeologia (2024) e in Geografia fisica e Geomorfologia (2023).
 
