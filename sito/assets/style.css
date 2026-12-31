@@ -14,7 +14,7 @@ body>header,footer{padding:24px 0;justify-content:space-between;font-size:15px}
 body>header{border-bottom:1px solid var(--line)}
 header a{text-decoration:none}.brand{gap:10px;font:550 22px var(--serif);letter-spacing:-.04em}
 nav{margin-left:auto}.lang{white-space:nowrap;font-size:14px}.lang a{color:#546359;text-decoration:underline}
-.ms,.eyebrow,.eyebrow a{color:var(--red)}
+.collaboration,.eyebrow,.eyebrow a{color:var(--red)}
 main{margin:clamp(40px,6vw,90px) auto;width:min(100%,865px)}
 main.home{width:auto;margin-top:clamp(30px,4vw,66px)}
 h1,h2,h3,.intro{font-family:var(--serif);font-weight:430;line-height:1.07;letter-spacing:-.045em;text-wrap:balance}
