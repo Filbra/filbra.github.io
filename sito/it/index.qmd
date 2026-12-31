@@ -42,7 +42,7 @@ pageclass: home
 ::: {.band}
 [Collaborazioni]{.eyebrow}
 
-Cerchi un supervisore per una fellowship o un partner per un progetto internazionale?
+**Cerchi un supervisore per una fellowship o un partner per un progetto internazionale?**
 
 [Parliamone →](collaboration.html)
 :::
