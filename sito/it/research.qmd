@@ -110,14 +110,10 @@ Coordino le ricerche in Marocco insieme ai colleghi dell’Université Ibn Zohr.
 
 Ho usato fonti agrarie storiche e modelli spaziali per stimare quanto carbonio si potrebbe accumulare ripristinando i filari nella Pianura Padano-Veneta. Il punto di partenza è la *coltura promiscua*, che associava seminativi e alberi, spesso utilizzati come sostegni vivi per le viti.
 
-[CORDIS ↗](https://cordis.europa.eu/project/id/101105219)
-
 ### [HiLSS](https://cordis.europa.eu/project/id/890561) {#hilss}
 
 [2020–2022 · MSCA Individual Fellowship · Newcastle University]{.eyebrow}
 
 Come è cambiata la perdita di suolo al variare delle pratiche agricole? Ho confrontato cartografie storiche e modelli di erosione nell’Appennino tosco-emiliano e in Galizia, in Spagna.
-
-[CORDIS ↗](https://cordis.europa.eu/project/id/890561) · [GitHub ↗](https://github.com/Filbra/HLC-RUSLE-HiLSS-Project)
 
 
