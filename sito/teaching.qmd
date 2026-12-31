@@ -46,6 +46,6 @@ I have co-supervised theses on prehistoric settlement in the Lombard Prealps, Br
 - 02.03.2026 · Agadir · *Historic Landscape Characterisation: A GIS Retrogressive Landscape Analysis*, Faculty of Languages, Arts and Human Sciences, Ibn Zohr University, Aït Melloul, Morocco.
 - 2023 · Genova · *Historic Landscape and Soil Sustainability*, ANTIGONE ERC Project Workshop, University of Genoa, Italy.
 - 25.05.2022 · Santiago de Compostela · *Computational Methods to Investigate the Character and Evolution of Historic Landscapes*, CISPAC, Universidade de Santiago de Compostela, Spain.
-- 23.11.2020 · Milano · Strumenti GIS e WebGIS per una lettura interattiva del paesaggio.
-- 29.05.2020 · Milano · “Point Pattern Analysis” e l’analisi dei sistemi insediativi romani e medievali in Pianura Padana.
-- 21.05.2020 · Pavia · Per rivis et paludibus: genesis, development and management of Early Medieval swamps (Po Plain, N Italy).
+- 23.11.2020 · Milano · Strumenti GIS e WebGIS per una lettura interattiva del paesaggio, University of Milano.
+- 29.05.2020 · Milano · “Point Pattern Analysis” e l’analisi dei sistemi insediativi romani e medievali in Pianura Padana, University of Milano.
+- 21.05.2020 · Pavia · Per rivis et paludibus: genesis, development and management of Early Medieval swamps (Po Plain, N Italy), University of Pavia.
