@@ -3,19 +3,115 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>$title$ | Filippo Brandolini</title>
-<meta name="description" content="$description$">
+<title>$if(slug)$$title$ | Filippo Brandolini$else$Filippo Brandolini | $if(italiano)$Geoarcheologia e geomorfologia a Milano$else$Geoarchaeology and geomorphology in Milan$endif$$endif$</title>
+<meta name="description" content="$if(slug)$$description$$else$$if(italiano)$Filippo Brandolini, Università degli Studi di Milano. Erosione del suolo, terrazzamenti e agroforestazione. Studi e contatti per collaborazioni, stampa e MSCA.$else$Filippo Brandolini, University of Milan. Research on soil erosion, agricultural terraces and agroforestry. Contact for research collaborations, media and MSCA.$endif$$endif$">
 <link rel="canonical" href="https://filbra.github.io/$if(italiano)$it/$endif$$slug$">
 <link rel="alternate" hreflang="en" href="https://filbra.github.io/$slug$">
 <link rel="alternate" hreflang="it" href="https://filbra.github.io/it/$slug$">
 <link rel="alternate" hreflang="x-default" href="https://filbra.github.io/$slug$">
-<meta property="og:title" content="$title$ | Filippo Brandolini">
-<meta property="og:description" content="$description$">
+<meta property="og:title" content="$if(slug)$$title$ | Filippo Brandolini$else$Filippo Brandolini | $if(italiano)$Geoarcheologia e geomorfologia a Milano$else$Geoarchaeology and geomorphology in Milan$endif$$endif$">
+<meta property="og:description" content="$if(slug)$$description$$else$$if(italiano)$Filippo Brandolini, Università degli Studi di Milano. Erosione del suolo, terrazzamenti e agroforestazione. Studi e contatti per collaborazioni, stampa e MSCA.$else$Filippo Brandolini, University of Milan. Research on soil erosion, agricultural terraces and agroforestry. Contact for research collaborations, media and MSCA.$endif$$endif$">
 <meta property="og:type" content="website">
+<meta property="og:url" content="https://filbra.github.io/$if(italiano)$it/$endif$$slug$">
+<meta property="og:site_name" content="Filippo Brandolini">
+<meta property="og:locale" content="$if(italiano)$it_IT$else$en_GB$endif$">
+<meta property="og:locale:alternate" content="$if(italiano)$en_GB$else$it_IT$endif$">
+<meta property="og:image" content="https://filbra.github.io/images/filippo-brandolini.webp">
+<meta property="og:image:alt" content="Filippo Brandolini">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:creator" content="@Filbrand">
+<meta name="author" content="Filippo Brandolini">
+<meta name="robots" content="max-image-preview:large">
 <link rel="stylesheet" href="$if(italiano)$../$endif$assets/style.css">
 <link rel="icon" href="$if(italiano)$../$endif$assets/mark.svg">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Person","name":"Filippo Brandolini","url":"https://filbra.github.io/","jobTitle":"Tenure-track Assistant Professor","worksFor":{"@type":"Organization","name":"University of Milan"},"sameAs":["https://www.researchgate.net/profile/Filippo-Brandolini", "https://www.linkedin.com/in/filippo-brandolini-unimi/", "https://orcid.org/0000-0001-7970-8578", "https://x.com/Filbrand", "https://www.scopus.com/authid/detail.uri?authorId=57201781106", "https://scholar.google.com/citations?user=gHL-DecAAAAJ&hl=en", "https://github.com/Filbra", "https://expertise.unimi.it/resource/person/35209"]}
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://filbra.github.io/#website",
+      "url": "https://filbra.github.io/",
+      "name": "Filippo Brandolini",
+      "inLanguage": [
+        "en",
+        "it"
+      ],
+      "publisher": {
+        "@id": "https://filbra.github.io/#filippo-brandolini"
+      }
+    },
+    {
+      "@type": "Person",
+      "name": "Filippo Brandolini",
+      "url": "https://filbra.github.io/",
+      "jobTitle": "Tenure-track Assistant Professor",
+      "worksFor": {
+        "@type": "CollegeOrUniversity",
+        "@id": "https://filbra.github.io/#unimi",
+        "name": "University of Milan",
+        "alternateName": "Università degli Studi di Milano",
+        "url": "https://www.unimi.it/"
+      },
+      "sameAs": [
+        "https://www.researchgate.net/profile/Filippo-Brandolini",
+        "https://www.linkedin.com/in/filippo-brandolini-unimi/",
+        "https://orcid.org/0000-0001-7970-8578",
+        "https://x.com/Filbrand",
+        "https://www.scopus.com/authid/detail.uri?authorId=57201781106",
+        "https://scholar.google.com/citations?user=gHL-DecAAAAJ&hl=en",
+        "https://github.com/Filbra",
+        "https://expertise.unimi.it/resource/person/35209"
+      ],
+      "@id": "https://filbra.github.io/#filippo-brandolini",
+      "image": "https://filbra.github.io/images/filippo-brandolini.webp",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "ORCID",
+        "value": "0000-0001-7970-8578"
+      },
+      "affiliation": {
+        "@type": "Organization",
+        "name": "Department of Earth Sciences “Ardito Desio”",
+        "parentOrganization": {
+          "@id": "https://filbra.github.io/#unimi"
+        }
+      },
+      "knowsAbout": [
+        "Geoarchaeology",
+        "Physical geography",
+        "Geomorphology",
+        "Soil erosion",
+        "Historical agricultural landscapes",
+        "Agroforestry",
+        "Agricultural terraces",
+        "Geographic information systems",
+        "Geoarcheologia",
+        "Geomorfologia",
+        "Erosione del suolo",
+        "Agroforestazione",
+        "Terrazzamenti agricoli"
+      ]
+    },
+    {
+      "@type": "$if(slug)$WebPage$else$ProfilePage$endif$",
+      "@id": "https://filbra.github.io/$if(italiano)$it/$endif$$slug$#webpage",
+      "url": "https://filbra.github.io/$if(italiano)$it/$endif$$slug$",
+      "name": "$if(slug)$$title$ | Filippo Brandolini$else$Filippo Brandolini | $if(italiano)$Geoarcheologia e geomorfologia a Milano$else$Geoarchaeology and geomorphology in Milan$endif$$endif$",
+      "description": "$if(slug)$$description$$else$$if(italiano)$Filippo Brandolini, Università degli Studi di Milano. Erosione del suolo, terrazzamenti e agroforestazione. Studi e contatti per collaborazioni, stampa e MSCA.$else$Filippo Brandolini, University of Milan. Research on soil erosion, agricultural terraces and agroforestry. Contact for research collaborations, media and MSCA.$endif$$endif$",
+      "inLanguage": "$lang$",
+      "isPartOf": {
+        "@id": "https://filbra.github.io/#website"
+      },
+      "author": {
+        "@id": "https://filbra.github.io/#filippo-brandolini"
+      },
+      "$if(slug)$about$else$mainEntity$endif$": {
+        "@id": "https://filbra.github.io/#filippo-brandolini"
+      }
+    }
+  ]
+}
 </script>
 </head>
 <body>
