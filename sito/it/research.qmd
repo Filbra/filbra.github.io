@@ -92,7 +92,7 @@ Progetto transetti di ricognizione, cartografo le strutture con QField e documen
 
 ## Progetti di ricerca {#projects}
 
-### [MATILDA](https://explorers.nationalgeographic.org/directory/filippo-brandolini) (2026). {#matilda}
+### [MATILDA](https://explorers.nationalgeographic.org/directory/filippo-brandolini) {#matilda}
 
 [Appennino settentrionale · National Geographic Society]{.eyebrow}
 
