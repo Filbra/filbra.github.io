@@ -176,3 +176,18 @@ body>header nav{gap:7px 16px}
 .notebook .listing-no-matching.d-none{display:none}
 .story figure img,.notebook .entry img{-webkit-touch-callout:none;-webkit-user-drag:none;user-select:none;-webkit-user-select:none}
 .notebook .entry img{object-position:center bottom}
+
+.story .note-meta{display:flex;align-items:center;flex-wrap:wrap;gap:8px 18px;margin:0 0 2.5rem}
+.story .note-meta .byline{margin:0}
+.note-share{position:relative;font:500 15px/1.4 Public,Arial,sans-serif}
+.note-share summary{display:inline-flex;align-items:center;gap:7px;cursor:pointer;border:1px solid var(--line);border-radius:24px;padding:8px 15px;list-style:none}
+.note-share summary::-webkit-details-marker{display:none}
+.note-share[open] summary,.note-share summary:hover{background:var(--ink);color:var(--paper)}
+.share-panel{position:absolute;z-index:5;top:calc(100% + 6px);left:0;width:min(290px,86vw);background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:10px;box-shadow:0 6px 18px #19392f18}
+.share-actions{display:grid;grid-template-columns:1fr 1fr}
+.share-actions :is(a,button){font:inherit;text-decoration:none;background:none;border:0;text-align:left;color:inherit;padding:12px 9px;cursor:pointer;border-radius:6px}
+.share-actions :is(a,button):hover{background:#19392f10;text-decoration:underline}
+.share-panel input{width:100%;font-size:16px}
+.share-panel [role=status]:not(:empty){padding:8px;font-size:14px}
+@media(max-width:680px){.note-meta{position:relative}.note-share{position:static}}
+@media print{.note-share{display:none}}

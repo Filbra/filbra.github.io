@@ -134,7 +134,16 @@ $endif$<meta property="og:image" content="https://filbra.github.io/$if(cover)$$c
 $if(storypost)$<article>
 <div class="eyebrow"><a href="../notes.html">Notes</a>$if(place)$ · $place$$endif$</div>
 <h1>$title$</h1>
-<p class="byline">Filippo Brandolini · <time datetime="$isodate$">$date$</time></p>
+<div class="note-meta"><p class="byline">Filippo Brandolini · <time datetime="$isodate$">$date$</time></p>
+<details class="note-share" hidden>
+<summary><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 15V3m-5 5 5-5 5 5M4 13v7h16v-7"/></svg>Share</summary>
+<div class="share-panel">
+<div class="share-actions"></div>
+<input type="text" readonly hidden aria-label="Article link">
+<div role="status"></div>
+</div>
+</details></div>
+<script defer src="../assets/share.js"></script>
 $endif$
 $body$
 $if(storypost)$</article><a class="backnotes" href="../notes.html">← All notes</a>$endif$
