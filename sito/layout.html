@@ -6,23 +6,23 @@
 <title>$if(slug)$$title$ | Filippo Brandolini$else$Filippo Brandolini | $if(italiano)$Geoarcheologia e geomorfologia a Milano$else$Geoarchaeology and geomorphology in Milan$endif$$endif$</title>
 <meta name="description" content="$if(slug)$$description$$else$$if(italiano)$Filippo Brandolini, Università degli Studi di Milano. Paesaggi storici, servizi ecosistemici e analisi spaziale. Studi e contatti per collaborazioni, stampa e MSCA.$else$Filippo Brandolini, University of Milan. Historical landscapes, ecosystem services and spatial analysis. Contact for research collaborations, media and MSCA.$endif$$endif$">
 <link rel="canonical" href="https://filbra.github.io/$if(italiano)$it/$endif$$slug$">
-<link rel="alternate" hreflang="en" href="https://filbra.github.io/$slug$">
+$if(note)$$else$<link rel="alternate" hreflang="en" href="https://filbra.github.io/$slug$">
 <link rel="alternate" hreflang="it" href="https://filbra.github.io/it/$slug$">
 <link rel="alternate" hreflang="x-default" href="https://filbra.github.io/$slug$">
-<meta property="og:title" content="$if(slug)$$title$ | Filippo Brandolini$else$Filippo Brandolini | $if(italiano)$Geoarcheologia e geomorfologia a Milano$else$Geoarchaeology and geomorphology in Milan$endif$$endif$">
+$endif$<meta property="og:title" content="$if(slug)$$title$ | Filippo Brandolini$else$Filippo Brandolini | $if(italiano)$Geoarcheologia e geomorfologia a Milano$else$Geoarchaeology and geomorphology in Milan$endif$$endif$">
 <meta property="og:description" content="$if(slug)$$description$$else$$if(italiano)$Filippo Brandolini, Università degli Studi di Milano. Paesaggi storici, servizi ecosistemici e analisi spaziale. Studi e contatti per collaborazioni, stampa e MSCA.$else$Filippo Brandolini, University of Milan. Historical landscapes, ecosystem services and spatial analysis. Contact for research collaborations, media and MSCA.$endif$$endif$">
-<meta property="og:type" content="website">
+<meta property="og:type" content="$if(storypost)$article$else$website$endif$">
 <meta property="og:url" content="https://filbra.github.io/$if(italiano)$it/$endif$$slug$">
 <meta property="og:site_name" content="Filippo Brandolini">
 <meta property="og:locale" content="$if(italiano)$it_IT$else$en_GB$endif$">
-<meta property="og:locale:alternate" content="$if(italiano)$en_GB$else$it_IT$endif$">
-<meta property="og:image" content="https://filbra.github.io/images/filippo-brandolini.webp">
-<meta property="og:image:alt" content="Filippo Brandolini">
-<meta name="twitter:card" content="summary">
+$if(note)$$else$<meta property="og:locale:alternate" content="$if(italiano)$en_GB$else$it_IT$endif$">
+$endif$<meta property="og:image" content="https://filbra.github.io/$if(cover)$$cover$$else$images/filippo-brandolini.webp$endif$">
+<meta property="og:image:alt" content="$if(coveralt)$$coveralt$$else$Filippo Brandolini$endif$">
+<meta name="twitter:card" content="$if(storypost)$summary_large_image$else$summary$endif$">
 <meta name="twitter:creator" content="@Filbrand">
 <meta name="author" content="Filippo Brandolini">
 <meta name="robots" content="max-image-preview:large">
-<link rel="stylesheet" href="$if(italiano)$../$endif$assets/style.css">
+<link rel="stylesheet" href="$if(storypost)$../$endif$$if(italiano)$../$endif$assets/style.css">
 <link rel="icon" href="data:,">
 <script type="application/ld+json">
 {
@@ -94,7 +94,7 @@
       ]
     },
     {
-      "@type": "$if(slug)$WebPage$else$ProfilePage$endif$",
+      "@type": "$if(storypost)$BlogPosting$else$$if(slug)$WebPage$else$ProfilePage$endif$$endif$",
       "@id": "https://filbra.github.io/$if(italiano)$it/$endif$$slug$#webpage",
       "url": "https://filbra.github.io/$if(italiano)$it/$endif$$slug$",
       "name": "$if(slug)$$title$ | Filippo Brandolini$else$Filippo Brandolini | $if(italiano)$Geoarcheologia e geomorfologia a Milano$else$Geoarchaeology and geomorphology in Milan$endif$$endif$",
@@ -106,9 +106,13 @@
       "author": {
         "@id": "https://filbra.github.io/#filippo-brandolini"
       },
+      $if(storypost)$"headline": "$title$",
+      "datePublished": "$isodate$",
+      $if(cover)$"image": "https://filbra.github.io/$cover$",$endif$
+      "mainEntityOfPage": "https://filbra.github.io/$slug$"$else$
       "$if(slug)$about$else$mainEntity$endif$": {
         "@id": "https://filbra.github.io/#filippo-brandolini"
-      }
+      }$endif$
     }
   ]
 }
@@ -116,17 +120,24 @@
 </head>
 <body>
 <a class="skip" href="#content">$if(italiano)$Vai al contenuto$else$Skip to content$endif$</a>
-<header><a class="brand" href="index.html">Filippo Brandolini</a>
+<header><a class="brand" href="$if(storypost)$../$endif$index.html">Filippo Brandolini</a>
 <nav>
-<a href="research.html">$if(italiano)$Ricerca$else$Research$endif$</a>
-<a href="publications.html">$if(italiano)$Pubblicazioni$else$Publications$endif$</a>
-<a href="conferences.html">$if(italiano)$Convegni$else$Conferences$endif$</a>
-<a href="teaching.html">$if(italiano)$Didattica$else$Teaching$endif$</a>
-<a href="cv.html">$if(italiano)$Profilo$else$Profile$endif$</a>
-<a class="collaboration" href="collaboration.html">$if(italiano)$Collaborazioni$else$Work with me$endif$</a></nav>
-<div class="lang">$if(italiano)$<a lang="en" hreflang="en" href="../$filelink$">EN</a> / <strong>IT</strong>$else$<strong>EN</strong> / <a lang="it" hreflang="it" href="it/$filelink$">IT</a>$endif$</div></header>
+<a href="$if(storypost)$../$endif$cv.html">$if(italiano)$Profilo$else$Profile$endif$</a>
+<a href="$if(storypost)$../$endif$research.html">$if(italiano)$Ricerca$else$Research$endif$</a>
+<a href="$if(storypost)$../$endif$publications.html">$if(italiano)$Pubblicazioni$else$Publications$endif$</a>
+<a href="$if(storypost)$../$endif$conferences.html">$if(italiano)$Convegni$else$Conferences$endif$</a>
+<a href="$if(storypost)$../$endif$teaching.html">$if(italiano)$Didattica$else$Teaching$endif$</a>
+<a lang="en" href="$if(italiano)$../$endif$$if(storypost)$../$endif$notes.html"$if(note)$ aria-current="true"$endif$>Notes</a>
+<a class="collaboration" href="$if(storypost)$../$endif$collaboration.html">$if(italiano)$Collaborazioni$else$Work with me$endif$</a></nav>
+<div class="lang">$if(note)$<strong>EN</strong> / <a lang="it" title="Homepage in italiano" href="$if(storypost)$../$endif$it/index.html">IT</a>$else$$if(italiano)$<a lang="en" hreflang="en" href="../$filelink$">EN</a> / <strong>IT</strong>$else$<strong>EN</strong> / <a lang="it" hreflang="it" href="it/$filelink$">IT</a>$endif$$endif$</div></header>
 <main id="content" class="$pageclass$">
+$if(storypost)$<article>
+<div class="eyebrow"><a href="../notes.html">Notes</a>$if(place)$ · $place$$endif$</div>
+<h1>$title$</h1>
+<p class="byline">Filippo Brandolini · <time datetime="$isodate$">$date$</time></p>
+$endif$
 $body$
+$if(storypost)$</article><a class="backnotes" href="../notes.html">← All notes</a>$endif$
 </main>
 <footer><div><b>Filippo Brandolini</b><br>$if(italiano)$Dipartimento di Scienze della Terra “Ardito Desio”<br>Università degli Studi di Milano$else$Department of Earth Sciences “Ardito Desio”<br>University of Milan$endif$</div>
 <div class="net"><a href="mailto:filippo.brandolini@unimi.it">filippo.brandolini@unimi.it</a>
@@ -140,6 +151,13 @@ $body$
 <a rel="me" href="https://expertise.unimi.it/resource/person/35209">UNIMI ↗</a>
 </div></div></footer>
 <script>
+$if(note)$
+for (const eventName of ["contextmenu","dragstart"]) {
+  document.addEventListener(eventName, e => {
+    if (e.target.matches(".story figure img, .notebook .entry img")) e.preventDefault();
+  });
+}
+$endif$
 for (const a of document.querySelectorAll('a[href]')) {
   if (['http:', 'https:'].includes(a.protocol) && a.origin !== location.origin) {
     a.target = '_blank';
@@ -147,5 +165,5 @@ for (const a of document.querySelectorAll('a[href]')) {
   }
 }
 </script>
-<script defer src="$if(italiano)$../$endif$assets/analytics.js"></script>
+<script defer src="$if(storypost)$../$endif$$if(italiano)$../$endif$assets/analytics.js"></script>
 </body></html>

@@ -1,0 +1,22 @@
+---
+title: Notes
+description: "Field notes by Filippo Brandolini on farming, water and the history of landscapes."
+lang: en
+note: true
+pageclass: notebook
+slug: notes.html
+listing:
+  contents: "notes/*.qmd"
+  sort: "date desc"
+  template: notes.ejs
+  sort-ui: false
+  filter-ui: false
+  page-size: 30
+---
+
+# Notes
+
+[Short stories about the places people farm and the traces they leave behind.]{.intro}
+
+::: {#listing}
+:::

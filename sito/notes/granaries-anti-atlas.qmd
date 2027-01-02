@@ -1,0 +1,41 @@
+---
+title: "The Amazigh Granaries of Morocco’s Anti-Atlas"
+date: 2027-01-02
+place: "Western Anti-Atlas, Morocco"
+description: "On a map of Morocco’s fortified granaries, a patch of mountains looked empty. On the ground, we found fields almost everywhere we looked."
+image: ../images/notes/kerdous.jpg
+cover: images/notes/kerdous.jpg
+coveralt: "Terraces in the Kerdous mountains of Morocco"
+---
+
+Imagine you have a sack of grain to keep safe until next season. Where would you put it?
+
+In the hills of southern Morocco, one answer is easy to spot from a distance. Look up towards the skyline at Agadir Imaizen and you can pick out a building with thick walls and towers. From below, you might take it for a small castle.
+
+It’s a granary.
+
+<figure><img src="../images/notes/imaizen.jpg" alt="The hilltop at Agadir Imaizen and a closer view of the granary, with a cistern and a round threshing floor below."><figcaption>Agadir Imaizen. Find the granary on the hill at top left, then look for the low circle of stones at bottom right. <small>Brandolini et al. (2026), fig. 3 · Web edition with added credit · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></small></figcaption></figure>
+
+Across the western Anti-Atlas, Amazigh communities built fortified storehouses where people could keep grain and other valuables together. One such building is called an *agadir*. Several are *igoudar*.
+
+My colleagues and I used satellite images to mark the granaries on a map. As the dots appeared, a gap took shape. They clustered around the edges of the Kerdous mountains and along the rims of canyons. In the middle of the mountains, the map stayed blank.
+
+Was there much of a harvest to store up there?
+
+To answer that, it helps to know what a field looks like in this part of Morocco. In the oasis of Targua N’Touchka, you can follow the water. It flows downhill from springs through narrow channels. Growers take turns diverting it into small plots among the palms. From across the valley, the green gives the fields away.
+
+<figure><img loading="lazy" src="../images/notes/oasis.jpg" alt="A green ribbon of palms winds along the valley at Targua N’Touchka. Smaller views show plots among the trees and terraces on the slopes."><figcaption>Targua N’Touchka. The palms catch the eye first. Look higher up the slopes and you can see rows of narrow terraces. <small>Brandolini et al. (2026), fig. 5 · Web edition with added credit · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></small></figcaption></figure>
+
+Deeper in the Kerdous mountains, we learned to look for lines of stone. A low wall curves around a hillside, holding back just enough earth to make a strip of level ground. A little higher up, another wall does the same. Once you spot the first terrace, a whole hillside of fields comes into view.
+
+There were villages here too, tucked into the few places flat enough for houses. And near the houses we found a familiar shape.
+
+Remember the circle of stones at Agadir Imaizen? That was a threshing floor. After the harvest, farmers spread cut stalks on the paving to separate the grain. Even where the houses stood empty, those circles still told us what people had done there.
+
+<figure class="narrow"><img loading="lazy" src="../images/notes/kerdous.jpg" alt="Three views of the Kerdous interior showing long bands of terraced ground on rocky hillsides."><figcaption>The blank patch on our map, seen from the ground. Terraces cover much of the land that people could farm. <small>Brandolini et al. (2026), fig. 6 · Web edition with added credit · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></small></figcaption></figure>
+
+In the parts of the interior we explored, we found no fortified granaries. Perhaps the mountains themselves offered protection. If reaching a village meant finding a way through steep, narrow valleys, there may have been less reason to build a separate stronghold. We still have to test that idea.
+
+For now, we can follow the grain from the field to the threshing floor. But when the farmer lifted that sack onto a shoulder, which way did they turn?
+
+[Read the full article in *Antiquity* ↗](https://doi.org/10.15184/aqy.2026.10495)

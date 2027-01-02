@@ -1,0 +1,8 @@
+lang: en
+pageclass: story
+note: true
+storypost: true
+author: Filippo Brandolini
+date-format: D MMMM YYYY
+filters:
+  - ../note.lua

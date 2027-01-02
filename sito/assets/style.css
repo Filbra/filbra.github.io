@@ -148,3 +148,31 @@ main.home{margin-top:0}
 .pager button:focus-visible{outline-color:white}
 .pager span{text-shadow:0 1px 3px #091b18}
 input::placeholder{color:#546359;opacity:1}
+
+/* Shared English field notes */
+body>header nav a.collaboration{font-weight:750}
+body>header nav{gap:clamp(14px,1.8vw,30px)}
+.notebook .entry{border-block-start:1px solid var(--line);padding-block:30px}
+.notebook .entry>a{display:flex;align-items:center;gap:clamp(24px,4vw,48px);text-decoration:none}
+.notebook .entry img{width:32%;aspect-ratio:5/4;object-fit:cover;object-position:50% 100%}
+.notebook .entry h2{margin:10px 0 15px;border:0;padding:0}
+.notebook .entry a:hover h2{text-decoration:underline;text-decoration-thickness:1px}
+.notebook .entry p{margin:0;font-size:17px}
+main.story{max-width:740px;font:400 clamp(20px,1.65vw,23px)/1.55 var(--serif)}
+.story h1{font-size:clamp(44px,5.4vw,75px);margin:18px 0}
+.story .byline,.story figcaption,.story .eyebrow,.backnotes{font-family:Public,Arial,sans-serif}
+.story .byline{font-size:15px;margin-bottom:2.5rem}
+.story figure{margin:1.75em auto}
+.story figure.narrow{max-width:540px}
+.story figure img{display:block;width:100%;height:auto}
+.story figcaption{font-size:15px;line-height:1.5;margin-top:12px}
+.story small{display:block;margin-top:6px;color:#52655a}
+.story .backnotes{display:block;border-top:1px solid var(--line);padding-top:20px;font-size:16px}
+@media(max-width:670px){
+.notebook .entry>a{display:block}
+.notebook .entry img{width:100%;aspect-ratio:2.35;display:block;margin-bottom:18px}
+body>header nav{gap:7px 16px}
+}
+.notebook .listing-no-matching.d-none{display:none}
+.story figure img,.notebook .entry img{-webkit-touch-callout:none;-webkit-user-drag:none;user-select:none;-webkit-user-select:none}
+.notebook .entry img{object-position:center bottom}

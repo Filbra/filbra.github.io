@@ -1,7 +1,7 @@
 project:
   type: website
   output-dir: _site
-  render: ["*.qmd", "it/*.qmd"]
+  render: ["*.qmd", "it/*.qmd", "notes/*.qmd"]
   resources: [assets/, images/, robots.txt, googlef708154036dd8c38.html]
 website:
   title: "Filippo Brandolini"
