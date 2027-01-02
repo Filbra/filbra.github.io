@@ -16,7 +16,6 @@ listing:
 
 # Notes
 
-[Short stories about the places people farm and the traces they leave behind.]{.intro}
 
 ::: {#listing}
 :::

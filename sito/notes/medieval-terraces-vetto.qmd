@@ -1,0 +1,43 @@
+---
+title: "The Medieval Farming Terraces of the Northern Apennines"
+date: 2027-01-02
+place: "Vetto, Emilia-Romagna, Italy"
+description: "Farmers near Vetto were building terraces centuries earlier than previously thought. The evidence comes from quartz grains buried behind the stone walls."
+image: ../images/notes/vetto.jpg
+cover: images/notes/vetto.jpg
+coveralt: "Stone terrace walls beneath bare trees near Vetto in the Northern Apennines"
+---
+
+Farmers in the northern Apennines were building terraces centuries earlier than historians had thought. Around Vetto, in the Italian province of Reggio Emilia, earlier research placed the origins of terrace farming in the late eighteenth century. Our research shows that much of the work was already under way between the eleventh and thirteenth centuries.
+
+The eighteenth-century date still has a place in this history. At Ferro, one of the hillsides we studied, it marks a late renovation of a terrace. The distinction matters because a wall rebuilt several times can preserve very little of its original structure.
+
+<figure><img src="../images/notes/vetto.jpg" alt="A low stone wall runs across a grassy hillside beneath a row of leafless trees. More walls are visible uphill."><figcaption>Terraced farmland near Vetto. Stone walls retain soil on the slope, creating a series of gently inclined fields. <small>Brandolini et al. (2025), fig. 2 · Web edition with added credit · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></small></figcaption></figure>
+
+The new dates also extend the local history of farming beyond the written record. Vetto first appears in surviving documents in 1142. High on the slope at Ferro, the earliest evidence of terrace construction may date back to the ninth century.
+
+**Dating the soil behind the walls**
+
+To turn a steep slope into a field, farmers built a retaining wall and levelled the ground behind it. At Ferro, a trench revealed how carefully they sorted the material. They packed smaller stones against the back of the wall and cleared the larger stones from the soil above, where crops would grow.
+
+<figure><img loading="lazy" src="../images/notes/ferro-wall.jpg" alt="A photograph and drawing of a terrace in cross section. Large stones support smaller stones, with a deep layer of soil above."><figcaption>A terrace at Ferro in cross section. The large stones on the right form the retaining wall. Smaller stones reinforce it from behind, beneath a layer of cultivated soil. <small>Brandolini et al. (2025), fig. 5 · Web edition with added credit · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></small></figcaption></figure>
+
+Moving that soil exposed some of its quartz grains to daylight before burying them again. We used a technique called *optically stimulated luminescence* to estimate how long those grains had been buried.
+
+Quartz gradually stores energy from natural radiation in the surrounding sediment. Daylight releases much of that energy, so a grain exposed to enough sunlight starts accumulating a new signal once buried. In the laboratory, we stimulate the quartz with light and measure the faint glow it emits. The strength of that signal, together with the rate at which the grains receive radiation, allows us to estimate the time since burial.
+
+What the date means depends on where the sample came from. Soil sealed beneath a wall helps establish when the builders could have laid its foundations. Soil added higher up may record a repair hundreds of years later.
+
+**Farming through periods of climate change**
+
+At Ferro, Castello and Pineto, the earliest evidence of construction came from the upper slopes. The pattern was clearest at Ferro, where the terraces lower down generally showed more recent phases of work.
+
+<figure><img loading="lazy" src="../images/notes/ferro-slope.jpg" alt="A view across the terraces at Ferro. The earliest dates are near the top of the hill and the most recent ones near the road below."><figcaption>The hillside at Ferro. The labels show estimated dates for work on individual terraces. The earliest evidence comes from the upper slope, at P5. <small>Brandolini et al. (2025), fig. 8 · Web edition with added credit · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></small></figcaption></figure>
+
+The main period of terrace building overlapped with the Medieval Climate Anomaly, when relatively warm conditions may have made farming at higher elevations easier. During the same centuries, settlements grew around fortified sites in the Apennines. These changes may have increased demand for farmland. The dates alone cannot tell us how much each factor contributed.
+
+Some of the most substantial rebuilding took place during colder centuries known as the Little Ice Age. Farmers may have needed to repair damaged walls or keep sunny slopes in production when crops elsewhere were more likely to fail.
+
+The earliest dates at Ferro raise a further question about who organised the work. If the upper terraces were already in use before the lords of Canossa established their power in the region, local farming communities may have taken the initiative in bringing these slopes into cultivation.
+
+[Read the full article in *Scientific Reports* ↗](https://doi.org/10.1038/s41598-025-08396-2)
